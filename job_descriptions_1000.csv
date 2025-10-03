@@ -1,0 +1,1001 @@
+job_id,title,required_skills,min_experience,preferred_education,location,employment_type
+Job_1,Backend Developer,"Project Management, GCP, Spark, React, Azure, Data Warehousing, Spring Boot",5,M.Tech,Remote,Contract
+Job_2,IT Support Specialist,"CI/CD, Ethical Hacking, Computer Vision, AWS, MongoDB, Penetration Testing, Data Warehousing",3,BSc,Remote,Part-time
+Job_3,Frontend Developer,"Vue.js, Deep Learning, GCP, Spark, Communication, Cybersecurity",2,BSc,Hyderabad,Internship
+Job_4,AI Engineer,"Project Management, Agile, MongoDB, ETL, Machine Learning",2,MCA,Mumbai,Internship
+Job_5,Project Manager,"Python, Cybersecurity, Agile, MongoDB",1,M.Tech,Bangalore,Internship
+Job_6,Project Manager,"Node.js, AWS, Python, Terraform, SIEM",3,MCA,Pune,Contract
+Job_7,Project Manager,"NoSQL, Hadoop, Communication, Leadership",1,MSc,Delhi,Full-time
+Job_8,Web Developer,"Node.js, Flask, NLP, AWS, Firewalls",7,BSc,Bangalore,Contract
+Job_9,Database Administrator,"NoSQL, Computer Vision, Cybersecurity, React, Machine Learning, Data Warehousing",5,PhD,Delhi,Internship
+Job_10,Product Manager,"Ethical Hacking, Java, Spark, AWS",0,MCA,Hyderabad,Contract
+Job_11,Machine Learning Engineer,"Flask, Java, Linux, Machine Learning",0,BSc,Bangalore,Internship
+Job_12,Backend Developer,"Vue.js, Leadership, Docker, Cybersecurity, Communication, MongoDB",0,BBA,Pune,Contract
+Job_13,Frontend Developer,"TensorFlow, Django, NLP, Jira",2,M.E,Delhi,Part-time
+Job_14,Frontend Developer,"CI/CD, Vue.js, Express, JavaScript",0,MBA,Chennai,Contract
+Job_15,Product Manager,"Vue.js, Node.js, GCP, Penetration Testing, TensorFlow, PyTorch",3,BCA,Delhi,Internship
+Job_16,Product Manager,"Deep Learning, Express, JavaScript, Cybersecurity, SQL, MongoDB, Terraform",5,BCA,Pune,Contract
+Job_17,Backend Developer,"Java, Deep Learning, SQL, Scrum, Machine Learning",5,M.Tech,Bangalore,Part-time
+Job_18,Full Stack Developer,"JavaScript, Spark, Python, Cybersecurity",1,BSc,Mumbai,Part-time
+Job_19,Backend Developer,"Computer Vision, SIEM, Communication, CSS, Django, Penetration Testing",0,MBA,Hyderabad,Internship
+Job_20,Frontend Developer,"CI/CD, Ethical Hacking, NoSQL, Communication, Docker, PyTorch, Angular",3,BCA,Delhi,Part-time
+Job_21,Frontend Developer,"GCP, NoSQL, JavaScript, Hadoop, Python, Penetration Testing",1,B.Tech,Mumbai,Part-time
+Job_22,Frontend Developer,"Vue.js, Project Management, Deep Learning, Express",2,M.Tech,Remote,Full-time
+Job_23,Systems Analyst,"Hadoop, Leadership, Django, React",7,M.E,Chennai,Contract
+Job_24,Systems Analyst,"Ethical Hacking, Flask, Express, NoSQL, Hadoop",5,M.E,Bangalore,Contract
+Job_25,Machine Learning Engineer,"Project Management, Docker, Penetration Testing, Terraform, Data Warehousing",3,MCA,Mumbai,Part-time
+Job_26,Web Developer,"NoSQL, JavaScript, AWS, Communication, Agile, Machine Learning",0,PhD,Delhi,Part-time
+Job_27,Web Developer,"Ethical Hacking, Azure, Data Warehousing, HTML",7,MBA,Mumbai,Part-time
+Job_28,Database Administrator,"Ethical Hacking, NoSQL, Hadoop, SIEM",1,BSc,Hyderabad,Full-time
+Job_29,DevOps Engineer,"Java, Communication, Docker, Kubernetes, Data Warehousing",1,B.Tech,Bangalore,Part-time
+Job_30,Data Scientist,"Ethical Hacking, Firewalls, Agile, Angular, Jira",0,BBA,Mumbai,Internship
+Job_31,Cloud Engineer,"Flask, Express, JavaScript, Computer Vision",0,BSc,Delhi,Internship
+Job_32,Data Scientist,"SIEM, Agile, Angular, HTML",1,B.Tech,Chennai,Contract
+Job_33,Web Developer,JavaScript,3,PhD,Delhi,Part-time
+Job_34,Data Scientist,"Deep Learning, Leadership, Cybersecurity, Kubernetes, Scrum",3,BCA,Mumbai,Internship
+Job_35,Cybersecurity Analyst,"Node.js, Java, Communication, SQL, Terraform",3,BBA,Chennai,Internship
+Job_36,IT Support Specialist,"Flask, Computer Vision, MongoDB, ETL",1,BBA,Delhi,Part-time
+Job_37,Full Stack Developer,"PyTorch, MongoDB, Django, Penetration Testing, SIEM",5,M.Tech,Bangalore,Contract
+Job_38,Data Scientist,"Node.js, JavaScript, Hadoop, Communication, React, Data Warehousing",1,BBA,Bangalore,Internship
+Job_39,Project Manager,"Java, Spark, Cybersecurity, Firewalls, Scrum, Angular",0,BBA,Remote,Full-time
+Job_40,IT Support Specialist,"Deep Learning, NoSQL, Cybersecurity, PyTorch",5,MSc,Hyderabad,Contract
+Job_41,Frontend Developer,"CI/CD, MongoDB, Node.js, Data Warehousing",3,BBA,Bangalore,Contract
+Job_42,Web Developer,"NoSQL, Agile, Scrum, PyTorch, Azure, Angular, HTML",7,M.Tech,Mumbai,Full-time
+Job_43,Product Manager,"Flask, AWS, Communication, Penetration Testing, TensorFlow, PyTorch",1,BSc,Bangalore,Contract
+Job_44,AI Engineer,"Vue.js, Azure, Express, CSS, Machine Learning",5,PhD,Delhi,Full-time
+Job_45,Cybersecurity Analyst,"Vue.js, Project Management, NLP, Java, Computer Vision, Leadership, Firewalls",5,M.Tech,Chennai,Part-time
+Job_46,IT Support Specialist,"Linux, NoSQL, JavaScript, Hadoop, Leadership, Communication",7,MBA,Chennai,Part-time
+Job_47,Data Scientist,"Ethical Hacking, Project Management, NLP, Node.js, Java, Leadership",1,MCA,Hyderabad,Part-time
+Job_48,Backend Developer,"Ethical Hacking, Azure, Cybersecurity, MongoDB",7,B.E,Pune,Contract
+Job_49,Frontend Developer,"Ethical Hacking, Project Management, Java, Leadership, CSS",2,B.Tech,Chennai,Full-time
+Job_50,Data Scientist,"Vue.js, Ethical Hacking, Flask, NLP, ETL, SIEM, React",2,MCA,Delhi,Full-time
+Job_51,Machine Learning Engineer,"Ethical Hacking, Python, TensorFlow, Data Warehousing, Spring Boot",7,PhD,Bangalore,Internship
+Job_52,Database Administrator,"CI/CD, Node.js, Agile, React",3,M.E,Bangalore,Part-time
+Job_53,Cloud Engineer,"Project Management, Computer Vision, Communication, CSS",5,MCA,Remote,Contract
+Job_54,Cloud Engineer,"Computer Vision, Docker, Python, Terraform, TensorFlow",0,M.Tech,Mumbai,Full-time
+Job_55,Project Manager,"Ethical Hacking, Deep Learning, Express, Computer Vision",7,B.Tech,Hyderabad,Full-time
+Job_56,DevOps Engineer,"Flask, NLP, Linux, JavaScript, Leadership, MongoDB, Django",1,M.E,Remote,Part-time
+Job_57,Web Developer,"Deep Learning, Java, JavaScript, Communication, Docker, Cybersecurity",3,B.E,Hyderabad,Part-time
+Job_58,AI Engineer,"CI/CD, Ethical Hacking, Node.js, NLP, JavaScript, Hadoop, SQL",1,M.E,Remote,Full-time
+Job_59,IT Support Specialist,"NLP, Java, NoSQL, SQL, Terraform, Firewalls, Machine Learning",7,BSc,Remote,Internship
+Job_60,Backend Developer,"Vue.js, Linux, Computer Vision, Hadoop, CSS, Scrum",2,MSc,Remote,Internship
+Job_61,Database Administrator,"Vue.js, Ethical Hacking, Linux, Computer Vision",5,B.E,Pune,Part-time
+Job_62,Frontend Developer,"Hadoop, Machine Learning, Ethical Hacking, NoSQL",0,BBA,Remote,Full-time
+Job_63,DevOps Engineer,"NLP, Hadoop, Leadership, Penetration Testing, Scrum, Machine Learning",0,B.Tech,Delhi,Internship
+Job_64,DevOps Engineer,"CI/CD, NLP, Computer Vision, Docker, Cybersecurity",5,M.Tech,Bangalore,Full-time
+Job_65,Full Stack Developer,"Vue.js, NLP, Machine Learning, Django, Terraform, Scrum",0,MBA,Chennai,Full-time
+Job_66,Frontend Developer,"Node.js, Flask, SQL, MongoDB, Angular, Jira",0,MCA,Bangalore,Full-time
+Job_67,Database Administrator,"Project Management, Ethical Hacking, Penetration Testing, JavaScript",1,M.E,Bangalore,Full-time
+Job_68,Database Administrator,"CI/CD, NoSQL, JavaScript, Computer Vision",7,BBA,Pune,Contract
+Job_69,Project Manager,"Node.js, NLP, Linux, JavaScript, Spark, Penetration Testing",2,MSc,Hyderabad,Contract
+Job_70,Project Manager,"Ethical Hacking, GCP, Computer Vision, Agile",7,BBA,Mumbai,Internship
+Job_71,Product Manager,"Vue.js, Deep Learning, NoSQL, Computer Vision, Leadership",5,B.E,Chennai,Internship
+Job_72,IT Support Specialist,"Spark, React, Deep Learning, JavaScript",3,BCA,Bangalore,Full-time
+Job_73,DevOps Engineer,"Vue.js, Flask, NoSQL, Hadoop, Python",3,B.E,Pune,Contract
+Job_74,Systems Analyst,"Java, NoSQL, JavaScript, Firewalls, Scrum",5,M.E,Remote,Internship
+Job_75,Database Administrator,"Ethical Hacking, Deep Learning, Python, SIEM, Angular",2,MSc,Pune,Part-time
+Job_76,IT Support Specialist,"Project Management, NLP, Linux, Computer Vision",2,PhD,Remote,Part-time
+Job_77,DevOps Engineer,"CI/CD, Project Management, Data Warehousing, Spring Boot",1,BBA,Hyderabad,Part-time
+Job_78,Backend Developer,"Deep Learning, JavaScript, Spark, Computer Vision, Leadership, ETL, Firewalls",1,PhD,Chennai,Internship
+Job_79,Product Manager,"NLP, Spark, Python, Cybersecurity, ETL, SIEM",2,MCA,Mumbai,Internship
+Job_80,Data Scientist,"Vue.js, Project Management, GCP, Linux, Communication, Firewalls",1,BCA,Bangalore,Part-time
+Job_81,Machine Learning Engineer,"Java, Express, Communication, Docker, Penetration Testing, ETL, Firewalls",5,PhD,Pune,Full-time
+Job_82,Backend Developer,"Vue.js, Ethical Hacking, Node.js, Hadoop",0,MCA,Delhi,Part-time
+Job_83,AI Engineer,"CI/CD, GCP, Spark, Penetration Testing",0,BSc,Remote,Internship
+Job_84,Product Manager,"Computer Vision, AWS, SQL, Angular, HTML",7,M.Tech,Mumbai,Contract
+Job_85,Full Stack Developer,"Docker, CSS, Terraform, SIEM, Scrum",0,MBA,Bangalore,Internship
+Job_86,Systems Analyst,"Ethical Hacking, Project Management, Flask, Express",1,PhD,Hyderabad,Full-time
+Job_87,Database Administrator,"Node.js, Spark, AWS, Leadership",2,M.Tech,Pune,Internship
+Job_88,Full Stack Developer,"CI/CD, Computer Vision, Spark, Communication, ETL, PyTorch",3,B.E,Hyderabad,Internship
+Job_89,Backend Developer,"Ethical Hacking, Node.js, Computer Vision, Agile, SQL",0,BBA,Delhi,Part-time
+Job_90,Full Stack Developer,"MongoDB, Agile, Data Warehousing, Ethical Hacking",0,BSc,Bangalore,Part-time
+Job_91,Project Manager,"Ethical Hacking, Node.js, Linux, Jira, Agile, Firewalls, Kubernetes",5,PhD,Pune,Part-time
+Job_92,Backend Developer,"CI/CD, Deep Learning, Linux, Express, Communication, Machine Learning, Jira",5,PhD,Remote,Full-time
+Job_93,AI Engineer,"Vue.js, Hadoop, Python, Cybersecurity, Penetration Testing, Angular",7,BSc,Bangalore,Part-time
+Job_94,Cloud Engineer,"Project Management, Deep Learning, Express, AWS, Docker, Python, SIEM",1,MBA,Delhi,Contract
+Job_95,Data Scientist,"Computer Vision, Spark, Hadoop, CSS, React, Scrum, Jira",0,B.Tech,Chennai,Full-time
+Job_96,Full Stack Developer,"Deep Learning, Express, AWS, Cybersecurity, SIEM, Machine Learning",7,MCA,Mumbai,Part-time
+Job_97,IT Support Specialist,"Vue.js, Linux, AWS, Communication",1,MCA,Delhi,Part-time
+Job_98,Full Stack Developer,"Computer Vision, AWS, Agile, CSS",5,B.E,Hyderabad,Part-time
+Job_99,AI Engineer,"NLP, GCP, ETL, Azure, Data Warehousing",1,B.Tech,Chennai,Contract
+Job_100,Systems Analyst,"Node.js, Deep Learning, Linux, JavaScript, Python, SQL, Terraform",3,B.Tech,Remote,Internship
+Job_101,Backend Developer,"Flask, GCP, Computer Vision",3,BSc,Mumbai,Full-time
+Job_102,Frontend Developer,"Ethical Hacking, Node.js, Deep Learning, GCP",7,B.E,Chennai,Internship
+Job_103,Frontend Developer,"Ethical Hacking, GCP, Hadoop, Cybersecurity, Agile, MongoDB",1,BSc,Hyderabad,Full-time
+Job_104,Product Manager,"Deep Learning, Linux, Computer Vision, SQL",2,B.E,Chennai,Contract
+Job_105,Backend Developer,"Vue.js, Ethical Hacking, Node.js, JavaScript",3,BCA,Delhi,Internship
+Job_106,Machine Learning Engineer,"Express, Spark, Python, MongoDB, CSS, Machine Learning",2,MCA,Remote,Full-time
+Job_107,Product Manager,"Project Management, Node.js, NLP, Cybersecurity, CSS, Django, Kubernetes",7,B.Tech,Remote,Contract
+Job_108,Project Manager,"NoSQL, Cybersecurity, SIEM, Spring Boot, Jira",5,M.E,Bangalore,Part-time
+Job_109,Web Developer,"MongoDB, SIEM, Data Warehousing, Cybersecurity",2,BSc,Bangalore,Full-time
+Job_110,Cloud Engineer,"Hadoop, Deep Learning, Java, NoSQL",5,MSc,Delhi,Part-time
+Job_111,AI Engineer,"Communication, Python, Agile, SIEM",3,PhD,Delhi,Part-time
+Job_112,Frontend Developer,"Linux, Spark, SIEM, Penetration Testing, Terraform, ETL",0,BSc,Bangalore,Part-time
+Job_113,Systems Analyst,"Project Management, Node.js, JavaScript, Leadership, Docker, CSS, PyTorch",5,M.E,Remote,Internship
+Job_114,Product Manager,"Ethical Hacking, Project Management, Linux, NoSQL, Spark, Communication, CSS",0,BCA,Hyderabad,Full-time
+Job_115,DevOps Engineer,"Vue.js, Ethical Hacking, NoSQL, SQL, Kubernetes",3,BSc,Pune,Contract
+Job_116,AI Engineer,"Vue.js, Computer Vision, ETL, HTML",7,PhD,Remote,Part-time
+Job_117,Cybersecurity Analyst,"Java, Django, TensorFlow, Firewalls, React, HTML",5,MBA,Delhi,Contract
+Job_118,Systems Analyst,"Flask, Deep Learning, NLP, Agile, SQL",5,BCA,Bangalore,Full-time
+Job_119,Product Manager,"TensorFlow, NLP, Penetration Testing",3,B.E,Remote,Part-time
+Job_120,Cybersecurity Analyst,"Deep Learning, GCP, Firewalls, SIEM, Machine Learning",2,BCA,Pune,Part-time
+Job_121,Cloud Engineer,"Ethical Hacking, Deep Learning, AWS, MongoDB, Scrum, PyTorch",1,M.Tech,Pune,Contract
+Job_122,Product Manager,"Ethical Hacking, NLP, Flask, GCP",5,MSc,Remote,Contract
+Job_123,Project Manager,"NoSQL, Spark, Agile, CSS, PyTorch, Scrum",7,B.Tech,Mumbai,Full-time
+Job_124,AI Engineer,"Ethical Hacking, Express, Communication, MongoDB, TensorFlow",7,M.Tech,Pune,Part-time
+Job_125,Cloud Engineer,"Ethical Hacking, NLP, Java, Spark, AWS",5,B.Tech,Bangalore,Internship
+Job_126,AI Engineer,"Deep Learning, Express, SIEM, PyTorch, Kubernetes, Data Warehousing",1,MSc,Pune,Part-time
+Job_127,Full Stack Developer,"Vue.js, NLP, Computer Vision, AWS, Docker, SQL, Penetration Testing",1,MCA,Chennai,Part-time
+Job_128,Frontend Developer,"NLP, GCP, Computer Vision, Spark",3,BSc,Remote,Part-time
+Job_129,IT Support Specialist,"CI/CD, Vue.js, JavaScript, Spark, Python",3,M.Tech,Bangalore,Internship
+Job_130,Backend Developer,"Ethical Hacking, Java, JavaScript, AWS, Leadership",7,MBA,Hyderabad,Part-time
+Job_131,Web Developer,"CI/CD, Flask, NoSQL, Hadoop",1,MCA,Mumbai,Internship
+Job_132,Web Developer,"Scrum, Docker, Flask, Java",0,BSc,Remote,Contract
+Job_133,Project Manager,"CSS, Cybersecurity, Penetration Testing, MongoDB",1,MSc,Pune,Internship
+Job_134,Web Developer,"Linux, JavaScript, Spark, Leadership, SQL, Django, Penetration Testing",2,M.E,Delhi,Part-time
+Job_135,Product Manager,"Agile, Express, JavaScript",0,BSc,Remote,Internship
+Job_136,Cloud Engineer,"Linux, Spark, Python, CSS, Terraform, TensorFlow",2,M.Tech,Remote,Full-time
+Job_137,Cybersecurity Analyst,"Flask, Express, Hadoop, Cybersecurity",5,PhD,Remote,Contract
+Job_138,Product Manager,"Ethical Hacking, Flask, GCP, Hadoop, Communication, SQL",1,PhD,Pune,Full-time
+Job_139,Product Manager,"Docker, Data Warehousing, GCP, JavaScript",0,M.E,Chennai,Full-time
+Job_140,Machine Learning Engineer,"Linux, Express, Spark, Hadoop, SIEM",0,M.E,Hyderabad,Contract
+Job_141,Machine Learning Engineer,"Vue.js, GCP, Azure, Penetration Testing, Scrum",0,BSc,Hyderabad,Internship
+Job_142,Cloud Engineer,"Project Management, Hadoop, Leadership, Python, Terraform, TensorFlow",3,BCA,Hyderabad,Part-time
+Job_143,Database Administrator,"Computer Vision, SIEM, Python, Penetration Testing, PyTorch",5,MSc,Mumbai,Internship
+Job_144,Project Manager,"Flask, Java, JavaScript, AWS",3,MSc,Bangalore,Internship
+Job_145,Systems Analyst,"Ethical Hacking, NoSQL, Hadoop, Penetration Testing",2,B.Tech,Hyderabad,Internship
+Job_146,Cybersecurity Analyst,"Project Management, Linux, NoSQL, Hadoop",2,BCA,Pune,Full-time
+Job_147,Cloud Engineer,"Ethical Hacking, Node.js, NLP, JavaScript",3,B.E,Bangalore,Contract
+Job_148,Cybersecurity Analyst,"Vue.js, Node.js, Deep Learning, NoSQL, Agile, MongoDB",1,B.Tech,Hyderabad,Part-time
+Job_149,Web Developer,"CSS, SIEM, Spring Boot, JavaScript",0,BBA,Pune,Contract
+Job_150,AI Engineer,"Ethical Hacking, Node.js, Flask, Hadoop, Firewalls, Angular",3,BCA,Hyderabad,Contract
+Job_151,Cloud Engineer,"Communication, Docker, Terraform, Firewalls, React, Angular",0,MCA,Remote,Internship
+Job_152,Cloud Engineer,"Deep Learning, AWS, Docker, SIEM",7,MBA,Remote,Internship
+Job_153,Frontend Developer,"Ethical Hacking, Project Management, Node.js, Cybersecurity, MongoDB, Django, PyTorch",1,B.Tech,Bangalore,Part-time
+Job_154,DevOps Engineer,"TensorFlow, CSS, Hadoop, NLP",3,MBA,Hyderabad,Full-time
+Job_155,Project Manager,"Deep Learning, Computer Vision, JavaScript, CSS, Agile, Jira",7,MSc,Bangalore,Internship
+Job_156,Web Developer,"GCP, JavaScript, Leadership, Cybersecurity, Penetration Testing",3,BBA,Bangalore,Part-time
+Job_157,Cybersecurity Analyst,"Deep Learning, Linux, Computer Vision, NoSQL",7,MSc,Bangalore,Internship
+Job_158,Full Stack Developer,"Agile, Python, Penetration Testing, Cybersecurity",1,B.Tech,Pune,Contract
+Job_159,Project Manager,"Flask, JavaScript, Computer Vision, Communication, Agile, ETL, Kubernetes",1,BBA,Remote,Internship
+Job_160,Cloud Engineer,"Ethical Hacking, Node.js, NLP, Computer Vision, SQL, Penetration Testing",1,MBA,Delhi,Internship
+Job_161,Product Manager,"Vue.js, Project Management, Express, Spark",7,M.Tech,Hyderabad,Contract
+Job_162,Database Administrator,"CI/CD, Project Management, Spark, Agile, Penetration Testing, ETL",0,B.E,Hyderabad,Full-time
+Job_163,Systems Analyst,"Vue.js, Flask, Java, JavaScript, SIEM, Communication, Penetration Testing",3,MSc,Chennai,Full-time
+Job_164,Project Manager,"Hadoop, Leadership, Python, Cybersecurity, SQL, CSS, Machine Learning",1,BSc,Chennai,Contract
+Job_165,Machine Learning Engineer,"Project Management, NLP, Communication, Python, CSS, TensorFlow",3,MSc,Hyderabad,Internship
+Job_166,Database Administrator,"Ethical Hacking, Flask, Deep Learning, Hadoop, Django, ETL, SIEM",0,MCA,Bangalore,Internship
+Job_167,Data Scientist,"Node.js, Communication, Python, Agile, CSS, Penetration Testing",5,MSc,Bangalore,Internship
+Job_168,Cybersecurity Analyst,"Java, Communication, Python, Cybersecurity, Agile, PyTorch",0,BSc,Chennai,Contract
+Job_169,AI Engineer,"Ethical Hacking, Communication, Kubernetes, React, Machine Learning",1,B.Tech,Mumbai,Part-time
+Job_170,Database Administrator,"Deep Learning, Hadoop, MongoDB, Django, SIEM, Scrum",1,MCA,Pune,Part-time
+Job_171,Database Administrator,"Deep Learning, Linux, Hadoop, Communication, Docker, CSS, TensorFlow",7,MCA,Bangalore,Internship
+Job_172,Systems Analyst,"Spark, Agile, Scrum",5,BSc,Hyderabad,Full-time
+Job_173,AI Engineer,"Flask, NLP, Computer Vision, MongoDB, Django",7,M.E,Bangalore,Internship
+Job_174,Backend Developer,"Flask, NLP, Linux, Express",2,MCA,Pune,Part-time
+Job_175,Systems Analyst,"Node.js, GCP, SQL, Django, Kubernetes",5,B.Tech,Pune,Part-time
+Job_176,Web Developer,"CI/CD, Express, JavaScript, Leadership",3,BBA,Pune,Part-time
+Job_177,Product Manager,"Node.js, Hadoop, SIEM, SQL, PyTorch",7,M.Tech,Mumbai,Full-time
+Job_178,Systems Analyst,"Java, AWS, Communication, Python, MongoDB, ETL, Scrum",7,BCA,Bangalore,Part-time
+Job_179,Frontend Developer,"Flask, GCP, Leadership, Cybersecurity",1,PhD,Chennai,Part-time
+Job_180,DevOps Engineer,"JavaScript, Spark, SQL, Terraform",1,BBA,Bangalore,Full-time
+Job_181,Project Manager,"CI/CD, Deep Learning, JavaScript, Leadership, React",0,M.Tech,Pune,Part-time
+Job_182,Project Manager,"Project Management, Django, Python, Linux",3,BSc,Pune,Full-time
+Job_183,Machine Learning Engineer,"CI/CD, Node.js, Computer Vision, JavaScript",2,BCA,Delhi,Internship
+Job_184,Frontend Developer,"SQL, Project Management, Docker, Terraform",7,MBA,Bangalore,Part-time
+Job_185,Machine Learning Engineer,"Java, JavaScript, Docker, Scrum, Azure, Jira",7,MSc,Mumbai,Contract
+Job_186,Product Manager,"Vue.js, Project Management, AWS, SQL, Penetration Testing, Azure",5,B.Tech,Pune,Internship
+Job_187,Backend Developer,"PyTorch, Flask, Deep Learning",0,M.Tech,Mumbai,Full-time
+Job_188,Product Manager,"Java, NoSQL, Python, Agile",2,M.E,Delhi,Part-time
+Job_189,IT Support Specialist,"Ethical Hacking, Spark, Docker, Agile, ETL",1,B.E,Delhi,Full-time
+Job_190,Systems Analyst,"CI/CD, Ethical Hacking, Hadoop, Cybersecurity, MongoDB, React",1,BBA,Mumbai,Part-time
+Job_191,Backend Developer,"Vue.js, Project Management, GCP, AWS, MongoDB, Penetration Testing",0,MBA,Bangalore,Contract
+Job_192,IT Support Specialist,"Flask, Linux, CSS, MongoDB, Firewalls, SIEM, Angular",5,MCA,Delhi,Contract
+Job_193,Systems Analyst,"CI/CD, Vue.js, Project Management, JavaScript, Communication, Python, Cybersecurity",1,BSc,Delhi,Contract
+Job_194,Machine Learning Engineer,"Vue.js, Ethical Hacking, Linux, Spark",0,B.Tech,Delhi,Internship
+Job_195,Full Stack Developer,"Java, Deep Learning, SIEM, Leadership, Terraform, Firewalls",1,M.E,Mumbai,Part-time
+Job_196,Database Administrator,"Spark, SQL, Penetration Testing, Firewalls, Kubernetes",0,M.E,Hyderabad,Contract
+Job_197,Product Manager,"NLP, CSS, Django, React",7,B.E,Mumbai,Part-time
+Job_198,Machine Learning Engineer,"Hadoop, Java, Express",3,M.Tech,Mumbai,Internship
+Job_199,Systems Analyst,"Vue.js, Computer Vision, Leadership, Django, Penetration Testing, Jira",5,BCA,Mumbai,Contract
+Job_200,Database Administrator,"Flask, JavaScript, Computer Vision, Python",2,M.E,Chennai,Full-time
+Job_201,Systems Analyst,"Vue.js, Ethical Hacking, Flask, Java, Deep Learning",0,BSc,Bangalore,Full-time
+Job_202,Systems Analyst,"Project Management, Linux, GCP, CSS, Django",2,MBA,Bangalore,Full-time
+Job_203,Data Scientist,"Deep Learning, Express, JavaScript, TensorFlow",3,B.Tech,Pune,Part-time
+Job_204,Systems Analyst,"Node.js, Express, JavaScript, Computer Vision, Hadoop, SIEM, Firewalls",3,MSc,Pune,Full-time
+Job_205,Full Stack Developer,"Spark, Django, Terraform, Firewalls, SIEM, React, Angular",5,BSc,Delhi,Internship
+Job_206,Machine Learning Engineer,"NLP, Linux, SQL, CSS, Azure, HTML",3,BSc,Chennai,Contract
+Job_207,AI Engineer,"Java, NoSQL, Hadoop, Python, Cybersecurity, Terraform",3,BCA,Chennai,Internship
+Job_208,Web Developer,"Ethical Hacking, Java, GCP, SQL, ETL, Agile",3,PhD,Delhi,Internship
+Job_209,Database Administrator,"Vue.js, Ethical Hacking, Project Management, Linux, Python",5,MBA,Pune,Internship
+Job_210,Frontend Developer,"Vue.js, Spark, SQL, CSS, SIEM",2,B.Tech,Remote,Full-time
+Job_211,IT Support Specialist,"Project Management, Deep Learning, Leadership, Terraform",1,MCA,Remote,Part-time
+Job_212,Systems Analyst,"CI/CD, Flask, Python, SQL, MongoDB",1,M.Tech,Mumbai,Contract
+Job_213,DevOps Engineer,"CI/CD, NLP, Deep Learning, CSS, Terraform",5,B.Tech,Hyderabad,Contract
+Job_214,Database Administrator,"Project Management, Node.js, Leadership, Python, Penetration Testing",7,MBA,Chennai,Internship
+Job_215,IT Support Specialist,"Deep Learning, JavaScript, Leadership, Machine Learning, Penetration Testing, Terraform, React",2,B.Tech,Mumbai,Part-time
+Job_216,Product Manager,"Express, NoSQL, CSS, Django, Firewalls",3,MCA,Chennai,Part-time
+Job_217,Full Stack Developer,"Flask, NoSQL, Hadoop, Firewalls, Scrum",7,M.Tech,Mumbai,Part-time
+Job_218,Cloud Engineer,"Spark, SQL, Terraform, SIEM, React",5,BSc,Hyderabad,Full-time
+Job_219,Full Stack Developer,"Ethical Hacking, Node.js, Deep Learning, Linux, CSS, Penetration Testing",0,MSc,Hyderabad,Full-time
+Job_220,Data Scientist,"Project Management, AWS, SIEM, Communication, SQL",5,BCA,Delhi,Part-time
+Job_221,Cloud Engineer,"NLP, Java, Computer Vision, Communication, Cybersecurity",7,M.Tech,Delhi,Internship
+Job_222,Web Developer,"AWS, CSS, MongoDB, Penetration Testing, SIEM",7,M.Tech,Chennai,Internship
+Job_223,AI Engineer,"CI/CD, Java, JavaScript, Hadoop",1,B.Tech,Delhi,Part-time
+Job_224,Machine Learning Engineer,"Project Management, Flask, GCP, Computer Vision, MongoDB",1,B.Tech,Pune,Part-time
+Job_225,Project Manager,"NoSQL, AWS, Communication, Cybersecurity, Django",1,MSc,Bangalore,Internship
+Job_226,Cloud Engineer,"Node.js, Java, Computer Vision, JavaScript, Scrum",7,MBA,Hyderabad,Internship
+Job_227,AI Engineer,"Flask, Node.js, Linux, Computer Vision",5,PhD,Remote,Contract
+Job_228,Project Manager,"Node.js, Docker, Python, ETL, SIEM, Angular",7,M.E,Remote,Internship
+Job_229,Machine Learning Engineer,"CI/CD, GCP, Computer Vision, Leadership, Cybersecurity, Django, Machine Learning",7,B.Tech,Hyderabad,Full-time
+Job_230,Data Scientist,"Flask, Deep Learning, NLP, Spark, Django, SIEM",1,M.E,Hyderabad,Part-time
+Job_231,Database Administrator,"NLP, Deep Learning, Cybersecurity",5,MCA,Pune,Contract
+Job_232,Frontend Developer,"Node.js, Docker, Python, ETL, React, Scrum",7,B.E,Delhi,Contract
+Job_233,Database Administrator,"Project Management, NLP, Express, AWS",5,PhD,Mumbai,Contract
+Job_234,DevOps Engineer,"Ethical Hacking, Deep Learning, Hadoop, Leadership, SQL",2,BSc,Pune,Contract
+Job_235,Systems Analyst,"Project Management, MongoDB, Scrum, PyTorch, Azure, Data Warehousing",5,B.Tech,Delhi,Contract
+Job_236,Project Manager,"Express, Hadoop, Docker, CSS, SIEM, Azure",2,MCA,Hyderabad,Contract
+Job_237,Backend Developer,"Project Management, Express, Django, ETL",3,BCA,Mumbai,Contract
+Job_238,Project Manager,"Project Management, Node.js, NLP, JavaScript, NoSQL, Hadoop, SIEM",5,MCA,Delhi,Part-time
+Job_239,Database Administrator,"Express, NoSQL, CSS, ETL, TensorFlow",0,B.Tech,Chennai,Internship
+Job_240,Data Scientist,"Firewalls, AWS, Linux",0,M.E,Remote,Full-time
+Job_241,Cybersecurity Analyst,"Vue.js, Project Management, Express, Hadoop, Agile, Data Warehousing",7,B.Tech,Bangalore,Contract
+Job_242,AI Engineer,"Node.js, AWS, React, Azure",2,B.E,Remote,Contract
+Job_243,Cybersecurity Analyst,"Spark, AWS, Cybersecurity, CSS, MongoDB, Penetration Testing",5,BCA,Chennai,Internship
+Job_244,Cybersecurity Analyst,"Express, Leadership, SQL, CSS",0,B.E,Pune,Full-time
+Job_245,Backend Developer,"Deep Learning, Express, JavaScript, NoSQL, Communication, MongoDB, Terraform",1,PhD,Remote,Contract
+Job_246,Systems Analyst,"NoSQL, JavaScript, Communication, Cybersecurity",1,BCA,Chennai,Internship
+Job_247,Project Manager,"Communication, Cybersecurity, CSS, Firewalls, Angular, Spring Boot",7,B.E,Bangalore,Internship
+Job_248,Backend Developer,"NLP, Java, AWS, Docker, Django",2,BCA,Hyderabad,Part-time
+Job_249,Frontend Developer,"Express, Hadoop, Django, ETL, Azure",0,BBA,Pune,Part-time
+Job_250,Cloud Engineer,"Ethical Hacking, Project Management, Azure, Leadership, Cybersecurity, Terraform, Machine Learning",0,MCA,Mumbai,Part-time
+Job_251,Cloud Engineer,"SQL, Vue.js, Angular",1,M.Tech,Pune,Internship
+Job_252,Backend Developer,"Node.js, Java, Computer Vision, Spark, Communication",1,B.E,Pune,Full-time
+Job_253,Cybersecurity Analyst,"Vue.js, Ethical Hacking, Java, Hadoop, Leadership, Python, Penetration Testing",1,M.Tech,Mumbai,Full-time
+Job_254,DevOps Engineer,"Flask, SIEM, SQL, Penetration Testing",7,BCA,Remote,Full-time
+Job_255,Machine Learning Engineer,"JavaScript, Computer Vision, Python, Cybersecurity",1,M.Tech,Mumbai,Part-time
+Job_256,Full Stack Developer,"Leadership, Python, SQL, React, Azure",0,B.Tech,Pune,Full-time
+Job_257,Cybersecurity Analyst,"NLP, Deep Learning, CSS, React, Spring Boot",3,BCA,Bangalore,Internship
+Job_258,Product Manager,"Ethical Hacking, Java, Deep Learning, Spark",1,M.E,Mumbai,Full-time
+Job_259,Frontend Developer,"CI/CD, Flask, Java, Deep Learning, NoSQL, Spark, Leadership",2,PhD,Delhi,Contract
+Job_260,AI Engineer,"Ethical Hacking, Flask, Linux, GCP",5,M.E,Delhi,Full-time
+Job_261,Web Developer,"Ethical Hacking, NoSQL, CSS, MongoDB, Firewalls, Azure, Angular",0,BSc,Chennai,Contract
+Job_262,Product Manager,"Docker, Kubernetes",7,B.Tech,Hyderabad,Part-time
+Job_263,Database Administrator,"Node.js, AWS, Python, Cybersecurity, Firewalls, Jira",2,M.Tech,Remote,Part-time
+Job_264,Product Manager,"Firewalls, React, Computer Vision, HTML",5,MCA,Mumbai,Part-time
+Job_265,Backend Developer,"Project Management, NLP, Cybersecurity, Machine Learning, Jira",1,B.Tech,Bangalore,Contract
+Job_266,DevOps Engineer,"NLP, Deep Learning, GCP, Spark, SIEM, Firewalls",2,M.E,Chennai,Contract
+Job_267,Cybersecurity Analyst,"CI/CD, GCP, Leadership, SQL, MongoDB, TensorFlow",7,BSc,Chennai,Part-time
+Job_268,Cybersecurity Analyst,"Node.js, Linux, JavaScript, NoSQL, SIEM",7,PhD,Mumbai,Contract
+Job_269,Product Manager,"NLP, JavaScript, Spark, NoSQL, AWS, Python",5,MSc,Hyderabad,Internship
+Job_270,Data Scientist,"Java, JavaScript, Spark, Hadoop, Leadership",3,B.Tech,Pune,Internship
+Job_271,Data Scientist,"Hadoop, Communication, Docker, SQL, CSS, Kubernetes",5,B.Tech,Pune,Contract
+Job_272,Backend Developer,"Node.js, GCP, Computer Vision, Spark, Docker",3,PhD,Hyderabad,Part-time
+Job_273,IT Support Specialist,"Node.js, Spark, Python, Cybersecurity, SQL",2,PhD,Bangalore,Part-time
+Job_274,Data Scientist,"Deep Learning, MongoDB, Penetration Testing, SIEM, HTML",0,BSc,Chennai,Contract
+Job_275,AI Engineer,"CI/CD, Vue.js, Express, JavaScript",1,MCA,Remote,Part-time
+Job_276,AI Engineer,"Computer Vision, Leadership, Cybersecurity, Penetration Testing, PyTorch",0,MBA,Delhi,Part-time
+Job_277,Frontend Developer,"CI/CD, Ethical Hacking, Node.js, Java, NLP, NoSQL",5,BCA,Remote,Part-time
+Job_278,Cloud Engineer,"MongoDB, Django, Python",0,M.Tech,Delhi,Part-time
+Job_279,Full Stack Developer,"Flask, Azure, Computer Vision, Communication",1,MSc,Mumbai,Contract
+Job_280,Database Administrator,"Project Management, Deep Learning, NoSQL, Docker",5,BCA,Remote,Part-time
+Job_281,Project Manager,"NLP, Linux, Computer Vision, JavaScript",0,MCA,Remote,Internship
+Job_282,AI Engineer,"Vue.js, Java, Linux, Deep Learning, Leadership, Cybersecurity",5,PhD,Mumbai,Contract
+Job_283,IT Support Specialist,"Vue.js, Linux, Computer Vision, JavaScript",1,MCA,Pune,Part-time
+Job_284,Cloud Engineer,"NLP, Node.js, Linux, Communication, Data Warehousing, Jira",7,B.Tech,Pune,Part-time
+Job_285,Data Scientist,"Vue.js, Ethical Hacking, Project Management, GCP, Linux, Cybersecurity, CSS",0,PhD,Pune,Full-time
+Job_286,IT Support Specialist,"Java, Computer Vision, AWS, Docker",2,B.Tech,Hyderabad,Full-time
+Job_287,Backend Developer,"NLP, GCP, Express, SIEM",2,BSc,Delhi,Contract
+Job_288,Cloud Engineer,"AWS, Agile, CSS, Machine Learning, HTML",1,MSc,Pune,Contract
+Job_289,Frontend Developer,"Ethical Hacking, MongoDB, Scrum, Angular, Jira",3,PhD,Pune,Part-time
+Job_290,Backend Developer,"Node.js, Computer Vision, Cybersecurity, SQL",2,MBA,Remote,Internship
+Job_291,Frontend Developer,"CI/CD, Vue.js, Ethical Hacking, AWS, Leadership",2,MBA,Mumbai,Internship
+Job_292,Frontend Developer,"TensorFlow, Ethical Hacking, Penetration Testing, Jira",0,M.E,Bangalore,Full-time
+Job_293,Backend Developer,"Spark, Cybersecurity, Django, Penetration Testing, Machine Learning, Angular",3,B.Tech,Bangalore,Part-time
+Job_294,DevOps Engineer,"Node.js, Deep Learning, Python, Agile, Data Warehousing",7,M.Tech,Remote,Part-time
+Job_295,Frontend Developer,"Vue.js, NLP, Linux, Hadoop, Scrum, SIEM, Machine Learning",1,M.Tech,Delhi,Full-time
+Job_296,IT Support Specialist,"Deep Learning, SIEM, Leadership, Django, TensorFlow",1,BBA,Hyderabad,Part-time
+Job_297,Cloud Engineer,"CI/CD, NLP, Express, Hadoop, Python, SQL",1,B.E,Pune,Full-time
+Job_298,Database Administrator,"Project Management, NLP, Flask, SQL, Penetration Testing",5,MSc,Delhi,Part-time
+Job_299,Backend Developer,"Vue.js, Project Management, Hadoop, Leadership, Docker, SIEM",2,MSc,Hyderabad,Full-time
+Job_300,Project Manager,"CI/CD, Ethical Hacking, Node.js, ETL",7,M.E,Chennai,Part-time
+Job_301,Full Stack Developer,"Ethical Hacking, Computer Vision, NoSQL, Hadoop, Leadership, Communication, TensorFlow",1,MSc,Remote,Internship
+Job_302,Machine Learning Engineer,"CI/CD, Node.js, NLP, AWS, Leadership",0,PhD,Pune,Internship
+Job_303,IT Support Specialist,"Project Management, Java, Linux, GCP",3,BSc,Pune,Part-time
+Job_304,Systems Analyst,"Vue.js, Java, AWS, Python, Cybersecurity",0,MBA,Remote,Full-time
+Job_305,Cloud Engineer,"CI/CD, Ethical Hacking, NLP, Java",5,MSc,Remote,Part-time
+Job_306,AI Engineer,"Node.js, Hadoop, Cybersecurity, MongoDB, Penetration Testing",0,M.Tech,Pune,Part-time
+Job_307,Product Manager,"Vue.js, Project Management, NLP, Deep Learning, GCP, Linux, Spark",7,B.E,Hyderabad,Full-time
+Job_308,Project Manager,"Vue.js, Flask, Computer Vision, PyTorch, Agile, Angular",2,MSc,Delhi,Internship
+Job_309,Product Manager,"Project Management, GCP, Communication, ETL, Azure, Data Warehousing",7,M.Tech,Bangalore,Part-time
+Job_310,Data Scientist,"Vue.js, NLP, GCP, AWS",5,BBA,Mumbai,Internship
+Job_311,Frontend Developer,"Vue.js, Ethical Hacking, Project Management, Deep Learning, Computer Vision, Docker",0,BSc,Hyderabad,Contract
+Job_312,Database Administrator,"Flask, JavaScript, Docker, Cybersecurity",3,BCA,Hyderabad,Contract
+Job_313,Machine Learning Engineer,"Leadership, Communication, Python, GCP",1,PhD,Bangalore,Internship
+Job_314,Backend Developer,"NLP, Deep Learning, Hadoop, Python",3,PhD,Mumbai,Part-time
+Job_315,Product Manager,"Vue.js, Ethical Hacking, SQL, SIEM",2,BCA,Delhi,Contract
+Job_316,Backend Developer,"SIEM, Communication, Leadership, ETL, Firewalls, PyTorch, React",2,BBA,Delhi,Full-time
+Job_317,Backend Developer,"CI/CD, Ethical Hacking, Leadership, Terraform, Scrum",5,BBA,Hyderabad,Contract
+Job_318,DevOps Engineer,"Project Management, NoSQL, Docker, Terraform, Angular, Jira",2,MCA,Pune,Full-time
+Job_319,Cybersecurity Analyst,"CI/CD, Communication, SQL, CSS",0,PhD,Mumbai,Internship
+Job_320,Machine Learning Engineer,"Leadership, SQL, CSS, ETL, Agile",3,B.E,Chennai,Contract
+Job_321,Project Manager,"CI/CD, Node.js, Flask, Computer Vision",2,MCA,Pune,Part-time
+Job_322,Full Stack Developer,"Leadership, Docker, Cybersecurity, SQL, Firewalls, Jira",3,MCA,Chennai,Full-time
+Job_323,Data Scientist,"Project Management, JavaScript, Django, Firewalls",5,B.Tech,Bangalore,Contract
+Job_324,Web Developer,"CI/CD, Linux, JavaScript, SQL",5,M.E,Remote,Internship
+Job_325,Cloud Engineer,"Deep Learning, SIEM, Communication, Python, Leadership, SQL, Django",3,MSc,Pune,Internship
+Job_326,IT Support Specialist,"NLP, JavaScript, Hadoop, Leadership, Agile",2,M.Tech,Chennai,Full-time
+Job_327,Systems Analyst,"Computer Vision, NoSQL, Hadoop, AWS, Leadership, Cybersecurity, TensorFlow",0,PhD,Delhi,Full-time
+Job_328,Cybersecurity Analyst,"Vue.js, Deep Learning, Computer Vision, SQL, SIEM, Agile",1,BCA,Mumbai,Contract
+Job_329,Machine Learning Engineer,"Project Management, Flask, Express, MongoDB, ETL, Agile",3,B.Tech,Chennai,Contract
+Job_330,DevOps Engineer,"Ethical Hacking, Java, Leadership, ETL, Agile, HTML",1,BCA,Bangalore,Part-time
+Job_331,DevOps Engineer,"Vue.js, Ethical Hacking, Express, NoSQL",2,B.Tech,Mumbai,Part-time
+Job_332,Machine Learning Engineer,,1,B.E,Chennai,Internship
+Job_333,Data Scientist,"NLP, Deep Learning, Communication, Python, Cybersecurity, Penetration Testing",2,MBA,Remote,Contract
+Job_334,Full Stack Developer,"Deep Learning, Linux, Terraform",7,BCA,Bangalore,Internship
+Job_335,Systems Analyst,"Computer Vision, Docker, Cybersecurity, ETL, Kubernetes",1,MSc,Hyderabad,Contract
+Job_336,IT Support Specialist,"Flask, NLP, Computer Vision, Hadoop, Python, MongoDB",1,MSc,Pune,Contract
+Job_337,IT Support Specialist,"Vue.js, Linux, Computer Vision, Penetration Testing",3,M.E,Hyderabad,Full-time
+Job_338,Frontend Developer,"CI/CD, Vue.js, SIEM, Spring Boot, HTML",1,MSc,Remote,Internship
+Job_339,Project Manager,"Ethical Hacking, Project Management, Flask, Linux, Terraform, SIEM",0,B.Tech,Delhi,Part-time
+Job_340,Systems Analyst,"Project Management, GCP, TensorFlow, PyTorch, Angular",3,MCA,Chennai,Part-time
+Job_341,Cybersecurity Analyst,"Vue.js, Flask, Hadoop, Python",3,B.E,Pune,Contract
+Job_342,Systems Analyst,"CI/CD, Kubernetes",0,PhD,Mumbai,Full-time
+Job_343,IT Support Specialist,"Agile, Django, SIEM, Azure, Angular",7,B.E,Delhi,Internship
+Job_344,Machine Learning Engineer,"Vue.js, Node.js, GCP, Computer Vision",3,PhD,Chennai,Full-time
+Job_345,Database Administrator,"NoSQL, Leadership, Python, ETL",1,MCA,Delhi,Part-time
+Job_346,IT Support Specialist,"Ethical Hacking, Linux, Computer Vision, ETL",5,MBA,Chennai,Part-time
+Job_347,Web Developer,"Vue.js, JavaScript, MongoDB, TensorFlow, Jira",7,MBA,Delhi,Contract
+Job_348,Product Manager,"Ethical Hacking, NLP, Deep Learning, Spark, Docker, Python",7,MSc,Chennai,Full-time
+Job_349,Cybersecurity Analyst,"CI/CD, Vue.js, Flask, Deep Learning, SQL, Django",0,PhD,Pune,Internship
+Job_350,Cybersecurity Analyst,"Ethical Hacking, Flask, NoSQL, Penetration Testing, PyTorch, Azure",2,MSc,Delhi,Full-time
+Job_351,Frontend Developer,"Ethical Hacking, Project Management, Node.js, NoSQL, Hadoop, Python, React",7,MCA,Delhi,Contract
+Job_352,DevOps Engineer,"SIEM, Communication, Cybersecurity, HTML",1,MCA,Chennai,Part-time
+Job_353,AI Engineer,"NLP, Deep Learning, Hadoop, AWS",7,B.Tech,Mumbai,Contract
+Job_354,Database Administrator,"JavaScript, SQL, MongoDB, Penetration Testing",0,PhD,Pune,Internship
+Job_355,Backend Developer,"CI/CD, NLP, Node.js, Deep Learning, Penetration Testing",7,MBA,Remote,Part-time
+Job_356,Database Administrator,"Linux, JavaScript, Leadership, Docker, Communication, CSS, Machine Learning",3,M.E,Mumbai,Contract
+Job_357,Project Manager,Hadoop,1,M.Tech,Mumbai,Full-time
+Job_358,DevOps Engineer,"Vue.js, Ethical Hacking, Flask, Java, Docker, MongoDB",5,PhD,Bangalore,Part-time
+Job_359,Frontend Developer,"GCP, Hadoop, CSS, ETL, Terraform, SIEM, Angular",2,MBA,Delhi,Internship
+Job_360,Data Scientist,"CI/CD, Express, Cybersecurity, Django, PyTorch, Machine Learning",1,PhD,Bangalore,Full-time
+Job_361,Systems Analyst,"Hadoop, Cybersecurity, MongoDB, Django, Penetration Testing",5,MBA,Remote,Full-time
+Job_362,Cloud Engineer,"Communication, Django, Java, Penetration Testing",7,MCA,Pune,Internship
+Job_363,Full Stack Developer,"NLP, Angular, Spring Boot",5,MCA,Hyderabad,Part-time
+Job_364,IT Support Specialist,"CI/CD, Ethical Hacking, Flask, Express, Cybersecurity",1,MCA,Mumbai,Internship
+Job_365,Cybersecurity Analyst,"Project Management, Communication",3,PhD,Hyderabad,Internship
+Job_366,Systems Analyst,"CI/CD, Express, JavaScript, Hadoop, Agile, Firewalls, Kubernetes",2,M.Tech,Mumbai,Part-time
+Job_367,Machine Learning Engineer,"Project Management, NLP, Flask, Express, Hadoop, ETL",5,M.Tech,Hyderabad,Internship
+Job_368,Systems Analyst,"Ethical Hacking, Spark, Python, Penetration Testing",2,BCA,Remote,Contract
+Job_369,DevOps Engineer,"Java, Communication, PyTorch, Machine Learning, Spring Boot",0,B.Tech,Delhi,Internship
+Job_370,Project Manager,"NLP, NoSQL",1,B.E,Hyderabad,Contract
+Job_371,DevOps Engineer,"Vue.js, Ethical Hacking, NLP, Java, Linux",5,BSc,Hyderabad,Full-time
+Job_372,Web Developer,"CSS, HTML",1,PhD,Remote,Full-time
+Job_373,Data Scientist,"CI/CD, NoSQL, Computer Vision, AWS, Communication, Python, Django",7,BBA,Delhi,Internship
+Job_374,DevOps Engineer,"Spark, NLP, Computer Vision, HTML",2,B.E,Remote,Contract
+Job_375,Machine Learning Engineer,"NoSQL, AWS, Communication, Cybersecurity",3,BBA,Pune,Part-time
+Job_376,DevOps Engineer,"TensorFlow, Machine Learning",2,B.E,Remote,Full-time
+Job_377,IT Support Specialist,"Ethical Hacking, Project Management, NoSQL, SIEM",2,BCA,Chennai,Internship
+Job_378,Full Stack Developer,"NLP, Java, NoSQL, Communication",7,B.E,Mumbai,Contract
+Job_379,Database Administrator,"CI/CD, GCP, NoSQL, Leadership, Cybersecurity",5,M.Tech,Hyderabad,Internship
+Job_380,Backend Developer,"NLP, Deep Learning, AWS, Python, Kubernetes",1,BCA,Chennai,Part-time
+Job_381,Project Manager,"Vue.js, Project Management, Express, JavaScript",5,B.E,Pune,Full-time
+Job_382,Web Developer,"Project Management, Java, Computer Vision, NoSQL, TensorFlow",3,BBA,Chennai,Internship
+Job_383,Cybersecurity Analyst,"Node.js, Deep Learning, GCP, Spark",3,M.Tech,Pune,Part-time
+Job_384,Web Developer,"Vue.js, NLP, Linux, Express",0,BSc,Hyderabad,Internship
+Job_385,Full Stack Developer,"NoSQL, Docker, CSS, Spring Boot, Jira",5,MSc,Chennai,Internship
+Job_386,Machine Learning Engineer,"Computer Vision, Spark, Scrum, Spring Boot, Jira",3,MSc,Mumbai,Contract
+Job_387,Cloud Engineer,"CI/CD, Java, Linux, Penetration Testing, Firewalls, TensorFlow",7,M.E,Mumbai,Contract
+Job_388,Data Scientist,"Computer Vision, JavaScript, Leadership, SIEM",2,PhD,Mumbai,Part-time
+Job_389,Web Developer,"NLP, Deep Learning, JavaScript, Communication, Jira",3,M.Tech,Mumbai,Contract
+Job_390,Cybersecurity Analyst,"GCP, Spark, AWS, Agile",5,BSc,Mumbai,Part-time
+Job_391,Cybersecurity Analyst,"Linux, Computer Vision, Cybersecurity, TensorFlow",7,BSc,Delhi,Internship
+Job_392,Product Manager,"Flask, NoSQL, Agile, MongoDB, Scrum",2,MSc,Chennai,Part-time
+Job_393,Systems Analyst,"Project Management, NLP, Linux, Spark, Hadoop, Python, Firewalls",5,M.Tech,Remote,Part-time
+Job_394,Systems Analyst,"Spark, Docker, Jira, HTML",7,PhD,Delhi,Internship
+Job_395,DevOps Engineer,"TensorFlow, Machine Learning, Kubernetes, Azure",2,MCA,Pune,Contract
+Job_396,IT Support Specialist,"Computer Vision, Hadoop, Communication, PyTorch, Scrum, Angular",1,B.E,Hyderabad,Full-time
+Job_397,Data Scientist,"Project Management, Azure, SIEM, Leadership",7,M.E,Delhi,Full-time
+Job_398,Machine Learning Engineer,"Flask, Linux, Communication, Cybersecurity, CSS, Kubernetes",0,BCA,Bangalore,Full-time
+Job_399,Cloud Engineer,"Vue.js, Spark, Hadoop, Firewalls, Angular",0,M.E,Bangalore,Internship
+Job_400,Systems Analyst,"Deep Learning, NoSQL, Hadoop, Agile",0,M.Tech,Mumbai,Part-time
+Job_401,Full Stack Developer,"Linux, Communication, Cybersecurity, TensorFlow",0,B.E,Remote,Part-time
+Job_402,Data Scientist,"Vue.js, Hadoop, Leadership, Cybersecurity, Agile",5,B.E,Bangalore,Contract
+Job_403,Product Manager,"Java, Deep Learning, Azure, Communication, Leadership",1,MCA,Mumbai,Part-time
+Job_404,Frontend Developer,"CI/CD, AWS, Leadership, SQL, Penetration Testing, React",0,B.E,Mumbai,Internship
+Job_405,Product Manager,"Java, NoSQL, Firewalls, Data Warehousing, Angular",7,MCA,Pune,Full-time
+Job_406,Cloud Engineer,"CI/CD, Ethical Hacking, Python, CSS, Scrum, Agile",7,PhD,Pune,Full-time
+Job_407,Web Developer,"Vue.js, GCP, Leadership, SQL, Data Warehousing, Angular",7,M.E,Hyderabad,Part-time
+Job_408,Web Developer,"Project Management, Deep Learning, Express, Hadoop, Docker",3,M.Tech,Chennai,Contract
+Job_409,Database Administrator,"CI/CD, Express, Communication, Cybersecurity",2,MBA,Remote,Full-time
+Job_410,Frontend Developer,"Ethical Hacking, Flask, GCP, JavaScript, Communication, Python, Cybersecurity",7,B.E,Bangalore,Full-time
+Job_411,Product Manager,"Node.js, Communication, CSS, Penetration Testing, TensorFlow, React",5,MBA,Remote,Contract
+Job_412,AI Engineer,"Ethical Hacking, Deep Learning, GCP, Leadership",2,BCA,Bangalore,Internship
+Job_413,Project Manager,"Deep Learning, Penetration Testing, ETL, Terraform, PyTorch, Kubernetes",1,MCA,Hyderabad,Contract
+Job_414,AI Engineer,"Flask, Express, Docker, Cybersecurity",5,M.Tech,Hyderabad,Internship
+Job_415,Frontend Developer,"Project Management, Hadoop, Docker, Python",3,BCA,Remote,Part-time
+Job_416,Full Stack Developer,"Project Management, Jira, AWS, Python",1,BSc,Hyderabad,Part-time
+Job_417,Cybersecurity Analyst,"Ethical Hacking, Deep Learning, Communication, Docker, Firewalls",5,MBA,Delhi,Part-time
+Job_418,Backend Developer,"Project Management, Deep Learning, GCP, Communication, Cybersecurity, Machine Learning, Azure",0,PhD,Bangalore,Part-time
+Job_419,Web Developer,"Vue.js, Ethical Hacking, Flask, Java",2,B.E,Delhi,Part-time
+Job_420,Backend Developer,"NoSQL, Hadoop, SIEM, Machine Learning, Django, Firewalls, PyTorch",5,BCA,Remote,Internship
+Job_421,Backend Developer,"Java, Python, Agile, CSS",0,M.E,Delhi,Contract
+Job_422,Machine Learning Engineer,"NLP, GCP, JavaScript, ETL, Kubernetes, Spring Boot, Jira",3,M.E,Bangalore,Internship
+Job_423,Frontend Developer,"Node.js, Deep Learning, Express, JavaScript, NoSQL, Hadoop, Computer Vision",1,M.Tech,Bangalore,Part-time
+Job_424,Project Manager,"Vue.js, Leadership, Communication, Cybersecurity",2,MBA,Delhi,Internship
+Job_425,Cybersecurity Analyst,"Project Management, NLP, Hadoop, Cybersecurity, Django, Penetration Testing, Data Warehousing",0,M.E,Chennai,Contract
+Job_426,AI Engineer,"NLP, JavaScript, Hadoop, Django, TensorFlow",1,PhD,Hyderabad,Full-time
+Job_427,Full Stack Developer,"Node.js, Flask, NoSQL, Cybersecurity",2,MSc,Pune,Contract
+Job_428,Data Scientist,"Node.js, Express, JavaScript, Computer Vision, Hadoop",5,B.E,Chennai,Internship
+Job_429,Project Manager,"TensorFlow, Agile, Linux",5,PhD,Chennai,Full-time
+Job_430,Web Developer,"Project Management, Java, GCP, Computer Vision, Django, TensorFlow",7,B.Tech,Delhi,Internship
+Job_431,Machine Learning Engineer,"Project Management, Node.js, Spark, AWS, Docker",1,MCA,Bangalore,Part-time
+Job_432,AI Engineer,"Flask, Deep Learning, Computer Vision, Spark, Communication, ETL",0,B.E,Mumbai,Contract
+Job_433,Full Stack Developer,"Project Management, Node.js, JavaScript, Spark, Docker",1,MBA,Delhi,Internship
+Job_434,Cybersecurity Analyst,"NLP, Python, Django, PyTorch, Scrum",1,M.E,Mumbai,Full-time
+Job_435,Machine Learning Engineer,"Vue.js, Penetration Testing, Linux",5,BCA,Mumbai,Full-time
+Job_436,Cloud Engineer,"Node.js, Linux, Cybersecurity, CSS, Django, Machine Learning, Angular",5,B.Tech,Pune,Part-time
+Job_437,Cybersecurity Analyst,"Ethical Hacking, NLP, Spark, Penetration Testing",1,MBA,Remote,Contract
+Job_438,Machine Learning Engineer,"Computer Vision, NoSQL, Docker, Kubernetes",5,BCA,Mumbai,Full-time
+Job_439,Web Developer,"CI/CD, Vue.js, NoSQL, SIEM, React",3,M.Tech,Remote,Full-time
+Job_440,Cybersecurity Analyst,"Vue.js, Project Management, Communication, Cybersecurity, CSS, Django",2,M.E,Bangalore,Full-time
+Job_441,Project Manager,"Computer Vision, Spark, MongoDB, React, HTML",1,MCA,Remote,Contract
+Job_442,IT Support Specialist,"Project Management, Java, GCP, JavaScript, Cybersecurity",5,MCA,Bangalore,Internship
+Job_443,Product Manager,"NLP, Cybersecurity, GCP, Jira",2,BCA,Delhi,Full-time
+Job_444,Product Manager,"CI/CD, Hadoop, Leadership, CSS, Django, Scrum, Kubernetes",0,B.E,Pune,Contract
+Job_445,Machine Learning Engineer,"Vue.js, Ethical Hacking, NLP, NoSQL, AWS, TensorFlow",2,MSc,Bangalore,Part-time
+Job_446,Data Scientist,"Java, AWS, Leadership, SQL, MongoDB",3,BBA,Mumbai,Full-time
+Job_447,DevOps Engineer,"Vue.js, Azure, Computer Vision, MongoDB, Machine Learning",1,MBA,Mumbai,Full-time
+Job_448,Frontend Developer,"Ethical Hacking, NLP, Express, NoSQL",0,MCA,Delhi,Part-time
+Job_449,Database Administrator,"Project Management, JavaScript, Hadoop, Cybersecurity, Django, Penetration Testing, ETL",0,PhD,Remote,Part-time
+Job_450,Machine Learning Engineer,"Ethical Hacking, Deep Learning, NoSQL, Python, CSS, MongoDB, Scrum",1,B.E,Pune,Full-time
+Job_451,AI Engineer,"Vue.js, Project Management, Spark, Leadership, MongoDB, Azure",5,MCA,Remote,Part-time
+Job_452,Product Manager,"SIEM, Machine Learning, Ethical Hacking",3,MCA,Chennai,Internship
+Job_453,Full Stack Developer,"Vue.js, Machine Learning, NLP",7,BSc,Bangalore,Internship
+Job_454,Data Scientist,"Spark, SIEM, TensorFlow, Terraform",0,BBA,Bangalore,Internship
+Job_455,Full Stack Developer,"Ethical Hacking, Flask, Scrum, Express, NoSQL, Leadership, Cybersecurity",0,BCA,Mumbai,Contract
+Job_456,Data Scientist,"Vue.js, Express, Computer Vision, Spark",7,B.E,Delhi,Contract
+Job_457,Backend Developer,"React, Node.js, HTML",0,MCA,Remote,Full-time
+Job_458,Web Developer,"Flask, JavaScript, AWS, SIEM, MongoDB, Penetration Testing",3,PhD,Pune,Internship
+Job_459,Backend Developer,"Vue.js, Project Management, NLP, JavaScript, Communication",5,BCA,Chennai,Internship
+Job_460,Product Manager,"Project Management, Express, Hadoop, Penetration Testing",2,MCA,Mumbai,Contract
+Job_461,IT Support Specialist,"Ethical Hacking, Azure, Python",5,B.E,Remote,Internship
+Job_462,Machine Learning Engineer,"CI/CD, Vue.js, AWS, Cybersecurity, CSS",0,BCA,Pune,Contract
+Job_463,Database Administrator,"Ethical Hacking, Deep Learning, GCP, Express",1,B.E,Remote,Internship
+Job_464,Data Scientist,"Ethical Hacking, Deep Learning, Azure, Cybersecurity, Kubernetes, Machine Learning",7,PhD,Delhi,Contract
+Job_465,Frontend Developer,"Scrum, Machine Learning, Python",7,BCA,Chennai,Part-time
+Job_466,DevOps Engineer,"CI/CD, Linux, Express, Hadoop, Cybersecurity, MongoDB",0,MBA,Bangalore,Full-time
+Job_467,Web Developer,"Vue.js, Project Management, Express, Penetration Testing",0,B.E,Hyderabad,Full-time
+Job_468,AI Engineer,"CI/CD, Project Management, GCP, Computer Vision",1,MBA,Chennai,Full-time
+Job_469,DevOps Engineer,"Leadership, Agile, Terraform, Computer Vision",7,B.Tech,Pune,Internship
+Job_470,Project Manager,"Vue.js, NoSQL, AWS, Docker, Cybersecurity",0,M.E,Pune,Internship
+Job_471,Web Developer,"CSS, Node.js, JavaScript",5,PhD,Hyderabad,Internship
+Job_472,AI Engineer,"CI/CD, Ethical Hacking, Deep Learning, Cybersecurity, HTML",1,M.Tech,Delhi,Full-time
+Job_473,Database Administrator,"Project Management, CSS, Node.js, JavaScript",3,MSc,Remote,Full-time
+Job_474,Machine Learning Engineer,"Linux, GCP, JavaScript, Spark, PyTorch",2,BSc,Hyderabad,Full-time
+Job_475,Machine Learning Engineer,"PyTorch, Leadership, CSS, SIEM, Agile",2,B.E,Delhi,Contract
+Job_476,Systems Analyst,"Java, Computer Vision, Agile, SQL, PyTorch",7,MCA,Pune,Contract
+Job_477,Product Manager,"Project Management, Flask, GCP, NoSQL, SIEM, CSS",2,MBA,Remote,Part-time
+Job_478,AI Engineer,"Spark, SQL, Firewalls, Scrum, Angular",1,M.E,Bangalore,Internship
+Job_479,IT Support Specialist,"NLP, JavaScript, Computer Vision, Communication, Docker",0,MBA,Mumbai,Contract
+Job_480,Product Manager,"Flask, Computer Vision, AWS, SIEM, SQL, Penetration Testing, PyTorch",5,B.E,Chennai,Internship
+Job_481,Project Manager,"Vue.js, Java, AWS, Communication, MongoDB",1,BBA,Mumbai,Contract
+Job_482,Product Manager,"CI/CD, Ethical Hacking, Java, Express, JavaScript, Spark, Penetration Testing",2,B.Tech,Chennai,Full-time
+Job_483,Cloud Engineer,"Flask, Node.js, NLP, SQL, ETL",7,BBA,Bangalore,Part-time
+Job_484,DevOps Engineer,"Vue.js, Node.js, NLP, NoSQL, Django, ETL",2,MCA,Delhi,Full-time
+Job_485,Project Manager,"Vue.js, Ethical Hacking, Node.js, Linux, Communication",2,B.E,Mumbai,Contract
+Job_486,Systems Analyst,"Ethical Hacking, NoSQL, Hadoop, AWS",2,B.Tech,Pune,Full-time
+Job_487,DevOps Engineer,"CI/CD, Project Management, Node.js, Flask",0,BCA,Pune,Contract
+Job_488,Product Manager,"Linux, JavaScript, NoSQL, Communication, Python, Cybersecurity",0,MBA,Bangalore,Full-time
+Job_489,Database Administrator,"JavaScript, Python, Terraform, TensorFlow, Jira",3,BSc,Hyderabad,Part-time
+Job_490,IT Support Specialist,"CI/CD, Vue.js, Ethical Hacking, Node.js",3,B.Tech,Remote,Full-time
+Job_491,Database Administrator,"NLP, Express, Spark, TensorFlow, React",1,MCA,Remote,Part-time
+Job_492,Cybersecurity Analyst,"CI/CD, Ethical Hacking, Leadership, SQL, Scrum",0,BSc,Delhi,Internship
+Job_493,Cybersecurity Analyst,"SIEM, Cybersecurity, Spring Boot, JavaScript",3,MCA,Delhi,Internship
+Job_494,Frontend Developer,"Vue.js, NLP, Java, SIEM, Leadership, CSS",0,MSc,Hyderabad,Internship
+Job_495,Cloud Engineer,"CI/CD, Machine Learning, TensorFlow, Terraform",3,MSc,Chennai,Full-time
+Job_496,Systems Analyst,"Ethical Hacking, Deep Learning, Linux, NoSQL, Communication, MongoDB, Terraform",5,BCA,Hyderabad,Contract
+Job_497,Project Manager,"Ethical Hacking, NLP, GCP, Express",3,M.E,Pune,Internship
+Job_498,Frontend Developer,"NLP, GCP, Express, NoSQL, PyTorch",0,M.E,Bangalore,Full-time
+Job_499,Web Developer,"Project Management, Node.js, NLP, Linux, Leadership, Docker, Cybersecurity",5,M.E,Chennai,Contract
+Job_500,Cloud Engineer,"Project Management, JavaScript, Spark, AWS, Django, ETL, Terraform",7,MSc,Hyderabad,Full-time
+Job_501,Systems Analyst,"NLP, Java, Linux, Deep Learning, AWS, Leadership, MongoDB",3,BCA,Mumbai,Part-time
+Job_502,Database Administrator,"Project Management, MongoDB, Firewalls, TensorFlow, SIEM",0,M.Tech,Chennai,Contract
+Job_503,Data Scientist,"Java, Hadoop, SQL, TensorFlow, PyTorch",7,PhD,Remote,Internship
+Job_504,Product Manager,"Ethical Hacking, Computer Vision, AWS, Penetration Testing",2,M.Tech,Delhi,Part-time
+Job_505,Frontend Developer,"TensorFlow, Penetration Testing",0,BBA,Delhi,Full-time
+Job_506,Machine Learning Engineer,"CI/CD, Node.js, NLP, Computer Vision",5,MCA,Hyderabad,Full-time
+Job_507,Cybersecurity Analyst,"CI/CD, Vue.js, SQL, React, Kubernetes, Data Warehousing",5,B.E,Bangalore,Full-time
+Job_508,Web Developer,"Leadership, Docker, Azure",0,B.Tech,Mumbai,Part-time
+Job_509,Project Manager,"CI/CD, Node.js, NLP, Hadoop, CSS",7,B.E,Hyderabad,Internship
+Job_510,Backend Developer,React,1,B.Tech,Mumbai,Full-time
+Job_511,Frontend Developer,"Ethical Hacking, Spark, SQL, Terraform",0,BCA,Pune,Full-time
+Job_512,Cybersecurity Analyst,"Vue.js, Ethical Hacking, Flask, Computer Vision, Python",2,BBA,Mumbai,Contract
+Job_513,Project Manager,"NLP, Communication, Docker, CSS, ETL",1,MCA,Remote,Part-time
+Job_514,Systems Analyst,"JavaScript, Docker, ETL, React, Machine Learning",7,MBA,Remote,Internship
+Job_515,Full Stack Developer,"Flask, Deep Learning, GCP, Terraform, PyTorch",7,B.E,Remote,Contract
+Job_516,Systems Analyst,"Linux, JavaScript, Cybersecurity, MongoDB",0,PhD,Bangalore,Contract
+Job_517,Cybersecurity Analyst,"GCP, Spark, MongoDB, Penetration Testing, TensorFlow, React",3,B.E,Chennai,Internship
+Job_518,Data Scientist,"Deep Learning, GCP, NoSQL, Spark, Firewalls, Kubernetes",2,B.E,Pune,Contract
+Job_519,Product Manager,"Linux, JavaScript, Cybersecurity, Firewalls, PyTorch, HTML",1,BBA,Mumbai,Full-time
+Job_520,Cybersecurity Analyst,"Node.js, Java, React, Machine Learning",3,M.E,Pune,Full-time
+Job_521,Project Manager,"Vue.js, Ethical Hacking, GCP, Express, Spark, Machine Learning",2,M.E,Hyderabad,Contract
+Job_522,Database Administrator,"CI/CD, Vue.js, SQL, MongoDB, Penetration Testing",2,BSc,Hyderabad,Internship
+Job_523,Data Scientist,"CI/CD, Node.js, Linux, TensorFlow, Machine Learning, Data Warehousing",0,BCA,Chennai,Part-time
+Job_524,Database Administrator,"NLP, GCP, Spark, Communication, CSS, SIEM",2,M.Tech,Hyderabad,Contract
+Job_525,Machine Learning Engineer,"NoSQL, JavaScript, Hadoop, SIEM",7,M.E,Chennai,Internship
+Job_526,Data Scientist,"CI/CD, GCP, Express, NoSQL, Hadoop, CSS, React",7,B.E,Delhi,Contract
+Job_527,Web Developer,"Deep Learning, Express, JavaScript, Spark, Hadoop",1,BCA,Delhi,Internship
+Job_528,Project Manager,"CI/CD, GCP, Hadoop, Cybersecurity, Agile, MongoDB",5,B.Tech,Delhi,Part-time
+Job_529,Cloud Engineer,"Spark, Python, Machine Learning, Data Warehousing, HTML",7,BCA,Mumbai,Internship
+Job_530,Machine Learning Engineer,"Node.js, Linux, Communication, Docker, Cybersecurity, Leadership, Firewalls",1,MBA,Remote,Internship
+Job_531,Systems Analyst,"Express, JavaScript, Computer Vision, Django, Penetration Testing, PyTorch",7,BSc,Pune,Part-time
+Job_532,Full Stack Developer,"Node.js, AWS, Agile, SQL",2,PhD,Bangalore,Contract
+Job_533,IT Support Specialist,"Flask, Express, Hadoop, ETL, Terraform, Firewalls",3,MCA,Bangalore,Part-time
+Job_534,Frontend Developer,"Flask, Deep Learning, Express, NoSQL",7,PhD,Bangalore,Internship
+Job_535,Cybersecurity Analyst,"Vue.js, NoSQL, Python, CSS",5,BSc,Delhi,Part-time
+Job_536,Cybersecurity Analyst,"CI/CD, Flask, Leadership, Python, Cybersecurity",1,MCA,Chennai,Part-time
+Job_537,Backend Developer,"Project Management, Flask, NoSQL, Computer Vision, Cybersecurity",5,B.E,Chennai,Contract
+Job_538,DevOps Engineer,"Flask, TensorFlow, SIEM, Data Warehousing",2,B.Tech,Remote,Internship
+Job_539,IT Support Specialist,"Ethical Hacking, NLP, Linux, Terraform",2,BCA,Pune,Part-time
+Job_540,Product Manager,"CI/CD, Vue.js, Computer Vision, Hadoop, AWS, Communication, Cybersecurity",3,M.Tech,Chennai,Part-time
+Job_541,Database Administrator,"Ethical Hacking, Node.js, Express, JavaScript, AWS",5,BSc,Pune,Internship
+Job_542,Machine Learning Engineer,"Flask, Deep Learning, GCP, Express, CSS, React",7,MSc,Mumbai,Internship
+Job_543,Web Developer,"Project Management, Spark, Penetration Testing, ETL, Kubernetes",0,BBA,Hyderabad,Full-time
+Job_544,DevOps Engineer,"Vue.js, Leadership, HTML",0,B.Tech,Remote,Full-time
+Job_545,Systems Analyst,"Vue.js, Computer Vision, NoSQL, MongoDB, Machine Learning, Scrum, Kubernetes",0,B.Tech,Bangalore,Internship
+Job_546,DevOps Engineer,"Node.js, GCP, Cybersecurity, SIEM, React, Spring Boot",7,BCA,Hyderabad,Contract
+Job_547,Web Developer,"Express, JavaScript, Communication, Python, Penetration Testing, ETL, TensorFlow",2,MBA,Delhi,Full-time
+Job_548,Machine Learning Engineer,"NLP, Java, NoSQL, JavaScript, Hadoop, Docker, CSS",2,PhD,Remote,Internship
+Job_549,Systems Analyst,"NLP, Express, JavaScript, Computer Vision",7,M.E,Delhi,Full-time
+Job_550,Web Developer,"Kubernetes, Python, Angular, HTML",2,BBA,Remote,Internship
+Job_551,Systems Analyst,"Node.js, Computer Vision, Spark, JavaScript, Leadership",0,BCA,Bangalore,Internship
+Job_552,Web Developer,"CI/CD, Project Management, Node.js, Linux, Express, NoSQL, Agile",5,B.E,Remote,Contract
+Job_553,DevOps Engineer,"Flask, NLP, AWS, Communication, ETL",5,M.E,Chennai,Contract
+Job_554,Cloud Engineer,"Project Management, Node.js, NoSQL, Hadoop, Django, Terraform",0,BSc,Mumbai,Internship
+Job_555,Web Developer,"Docker, Cybersecurity, Penetration Testing, PyTorch",0,B.Tech,Delhi,Internship
+Job_556,Cybersecurity Analyst,"NLP, JavaScript, SQL, PyTorch",5,MBA,Remote,Internship
+Job_557,Systems Analyst,"Flask, React, Scrum, Angular, Jira",3,M.Tech,Delhi,Contract
+Job_558,DevOps Engineer,"Leadership, MongoDB, Penetration Testing, TensorFlow",3,M.Tech,Pune,Full-time
+Job_559,AI Engineer,"NLP, Java, Linux, Deep Learning",7,BBA,Chennai,Full-time
+Job_560,Cloud Engineer,"CI/CD, Linux, Hadoop, SIEM",7,BCA,Pune,Contract
+Job_561,IT Support Specialist,"Linux, NoSQL, Leadership, ETL, Scrum",1,BBA,Remote,Internship
+Job_562,Data Scientist,"Ethical Hacking, Express, Spark, Python, Cybersecurity, SQL",5,B.E,Mumbai,Internship
+Job_563,Frontend Developer,"CI/CD, Communication, Agile, Penetration Testing",0,PhD,Bangalore,Part-time
+Job_564,Cloud Engineer,"Vue.js, Docker, Cybersecurity, Django, Firewalls, Scrum",3,BSc,Delhi,Contract
+Job_565,Systems Analyst,"Ethical Hacking, Hadoop, Terraform, PyTorch",5,BBA,Remote,Contract
+Job_566,Systems Analyst,"Flask, Deep Learning, GCP, NoSQL, Scrum, Azure, Jira",7,BCA,Hyderabad,Internship
+Job_567,Cybersecurity Analyst,"NLP, Scrum, SIEM, Docker",2,BCA,Mumbai,Part-time
+Job_568,DevOps Engineer,"Ethical Hacking, Project Management, Agile, Django",1,MBA,Hyderabad,Part-time
+Job_569,DevOps Engineer,"CI/CD, Express, JavaScript, Communication, SQL, Penetration Testing",3,BCA,Hyderabad,Contract
+Job_570,AI Engineer,"MongoDB, Node.js, GCP",7,M.Tech,Chennai,Part-time
+Job_571,Project Manager,"Project Management, Azure, Computer Vision, Hadoop, CSS",3,M.E,Mumbai,Part-time
+Job_572,Project Manager,"CI/CD, Node.js, Linux, NoSQL",5,MBA,Pune,Contract
+Job_573,Cybersecurity Analyst,"GCP, Linux, Hadoop, Communication, Leadership",7,M.E,Pune,Full-time
+Job_574,Systems Analyst,"Node.js, Express, JavaScript, AWS",5,PhD,Mumbai,Part-time
+Job_575,AI Engineer,"Ethical Hacking, Java, GCP, Express, Penetration Testing, ETL, Agile",2,MCA,Mumbai,Contract
+Job_576,Web Developer,"NLP, Java, GCP, Communication",0,MSc,Delhi,Part-time
+Job_577,Product Manager,"Project Management, Flask, Deep Learning, AWS, SIEM",0,BCA,Pune,Full-time
+Job_578,DevOps Engineer,"Ethical Hacking, Flask, NLP, Leadership",5,MSc,Pune,Part-time
+Job_579,Backend Developer,"Cybersecurity, Kubernetes, NLP, Computer Vision",1,MBA,Chennai,Contract
+Job_580,Web Developer,"GCP, PyTorch, Communication, TensorFlow, SIEM, Agile",3,B.E,Delhi,Full-time
+Job_581,Frontend Developer,"Flask, Java, Penetration Testing, PyTorch, Scrum",5,M.Tech,Chennai,Internship
+Job_582,Cloud Engineer,"Vue.js, Express, NoSQL, Hadoop, AWS, Scrum, PyTorch",3,BBA,Remote,Contract
+Job_583,Database Administrator,"Ethical Hacking, Project Management, Deep Learning, NoSQL, ETL, React, HTML",3,MBA,Remote,Part-time
+Job_584,Cybersecurity Analyst,"Deep Learning, Communication, Penetration Testing, Terraform, PyTorch, Agile",7,M.Tech,Chennai,Internship
+Job_585,Full Stack Developer,"Ethical Hacking, Express, JavaScript, MongoDB, Scrum, Firewalls",2,B.E,Hyderabad,Internship
+Job_586,Backend Developer,"Spark, Machine Learning, Data Warehousing, Spring Boot",0,M.E,Mumbai,Internship
+Job_587,DevOps Engineer,"Linux, Hadoop, Docker, Cybersecurity, MongoDB",0,B.Tech,Pune,Contract
+Job_588,Full Stack Developer,"CI/CD, Express, Spark, Hadoop, Leadership, Azure, Spring Boot",0,PhD,Mumbai,Internship
+Job_589,Backend Developer,"Communication, Docker, Terraform, PyTorch",3,B.E,Chennai,Internship
+Job_590,Full Stack Developer,"Deep Learning, Machine Learning, Penetration Testing, Agile, Jira",1,PhD,Hyderabad,Full-time
+Job_591,Machine Learning Engineer,"Linux, ETL, Terraform, Angular, HTML",5,B.E,Mumbai,Part-time
+Job_592,Data Scientist,"NLP, Java, Leadership, Django, Penetration Testing, Machine Learning",3,B.Tech,Delhi,Contract
+Job_593,Systems Analyst,"Deep Learning, Hadoop, Python, Kubernetes, Machine Learning",0,BBA,Mumbai,Contract
+Job_594,Cloud Engineer,"Vue.js, React, Kubernetes, Python",1,M.E,Delhi,Full-time
+Job_595,Cybersecurity Analyst,"NLP, Linux, Django, PyTorch, HTML",0,B.Tech,Chennai,Contract
+Job_596,Machine Learning Engineer,"CI/CD, Ethical Hacking, Java, Express, Computer Vision",5,PhD,Delhi,Internship
+Job_597,Database Administrator,"AWS, Agile, SQL, MongoDB, Penetration Testing, React",2,M.E,Delhi,Full-time
+Job_598,Backend Developer,"Vue.js, Communication, Python, Firewalls, Jira",5,MBA,Remote,Contract
+Job_599,Cybersecurity Analyst,"Node.js, Spark, Leadership, PyTorch",5,MCA,Mumbai,Part-time
+Job_600,Cloud Engineer,"Computer Vision, CSS, MongoDB, PyTorch, Data Warehousing",1,BSc,Remote,Internship
+Job_601,Full Stack Developer,"Ethical Hacking, Project Management, Computer Vision, Penetration Testing, PyTorch, Scrum, Spring Boot",1,MCA,Delhi,Full-time
+Job_602,Product Manager,"Node.js, Communication, Leadership, Cybersecurity, CSS, Machine Learning, Penetration Testing",7,M.E,Bangalore,Part-time
+Job_603,AI Engineer,"Project Management, CSS, Leadership, Node.js",1,B.Tech,Delhi,Part-time
+Job_604,DevOps Engineer,"NoSQL, Hadoop, Leadership, Cybersecurity, CSS, Firewalls, Agile",3,B.Tech,Chennai,Full-time
+Job_605,IT Support Specialist,"Ethical Hacking, Deep Learning, Computer Vision, NoSQL, Django, Penetration Testing",5,MBA,Delhi,Internship
+Job_606,Systems Analyst,"Deep Learning, SIEM, Docker, CSS, Firewalls, Machine Learning, Data Warehousing",0,MSc,Delhi,Contract
+Job_607,Frontend Developer,"Deep Learning, Express, JavaScript, Communication, CSS",3,BSc,Remote,Part-time
+Job_608,Systems Analyst,"Scrum, Firewalls, NLP, Penetration Testing",3,B.E,Chennai,Internship
+Job_609,Backend Developer,"Vue.js, CSS, Django, ETL, Data Warehousing",3,M.E,Remote,Part-time
+Job_610,Database Administrator,"Ethical Hacking, Flask, Computer Vision, Hadoop, Leadership, Docker",1,MSc,Delhi,Internship
+Job_611,Machine Learning Engineer,"Deep Learning, GCP, SQL, MongoDB, Penetration Testing, Terraform",0,PhD,Pune,Part-time
+Job_612,Machine Learning Engineer,"Vue.js, Project Management, Java, Computer Vision, Docker",5,BCA,Mumbai,Internship
+Job_613,Project Manager,"Ethical Hacking, Java, GCP, Deep Learning, Communication, Python, Terraform",1,MBA,Chennai,Part-time
+Job_614,Backend Developer,"Vue.js, Project Management, JavaScript, SIEM, TensorFlow, PyTorch",1,MSc,Mumbai,Part-time
+Job_615,Systems Analyst,"Scrum, PyTorch, Flask, Spring Boot",3,B.Tech,Chennai,Full-time
+Job_616,IT Support Specialist,"Express, CSS, ETL, TensorFlow",7,BSc,Bangalore,Full-time
+Job_617,Web Developer,"Vue.js, JavaScript, Cybersecurity, Agile, PyTorch",5,BBA,Mumbai,Full-time
+Job_618,AI Engineer,"Deep Learning, JavaScript, Hadoop, Penetration Testing, ETL",0,MBA,Remote,Full-time
+Job_619,Frontend Developer,"Ethical Hacking, Leadership, Penetration Testing, React, Machine Learning, Data Warehousing",0,MSc,Mumbai,Full-time
+Job_620,Backend Developer,"Leadership, MongoDB, Firewalls, Kubernetes, Machine Learning, Angular, Jira",0,MSc,Hyderabad,Internship
+Job_621,IT Support Specialist,"Leadership, Jira, Express, HTML",1,BCA,Hyderabad,Part-time
+Job_622,DevOps Engineer,"Azure, Computer Vision, Cybersecurity, Agile",1,M.Tech,Chennai,Part-time
+Job_623,Backend Developer,"GCP, JavaScript, Spark, Cybersecurity, CSS, Penetration Testing",0,MCA,Delhi,Part-time
+Job_624,Product Manager,"Ethical Hacking, Project Management, Flask, Cybersecurity, Agile, SQL, Terraform",2,PhD,Bangalore,Full-time
+Job_625,Backend Developer,"JavaScript, Spark, Hadoop, Communication, Firewalls",5,BCA,Pune,Internship
+Job_626,Product Manager,"SQL, Spark, NLP, JavaScript",1,B.Tech,Delhi,Part-time
+Job_627,Backend Developer,"CI/CD, NLP, Cybersecurity, Penetration Testing, Terraform, PyTorch, Scrum",2,MBA,Mumbai,Internship
+Job_628,Systems Analyst,"Linux, JavaScript, Computer Vision, SQL, CSS",5,MBA,Hyderabad,Part-time
+Job_629,DevOps Engineer,"Ethical Hacking, Express, Computer Vision, TensorFlow",7,MSc,Bangalore,Part-time
+Job_630,Systems Analyst,"CSS, AWS, SIEM",0,M.Tech,Pune,Part-time
+Job_631,Backend Developer,"Linux, Express, JavaScript, Spark, CSS",2,MCA,Delhi,Contract
+Job_632,Full Stack Developer,"Hadoop, Cybersecurity, Django, SIEM, Scrum",0,MBA,Hyderabad,Contract
+Job_633,Backend Developer,"Project Management, Node.js, Hadoop, AWS, Leadership, Python",0,MCA,Delhi,Part-time
+Job_634,Systems Analyst,"Deep Learning, GCP, AWS, Leadership",5,M.Tech,Remote,Full-time
+Job_635,Systems Analyst,"Kubernetes, Agile, Data Warehousing, Jira, Spring Boot, HTML",7,MSc,Hyderabad,Part-time
+Job_636,Web Developer,"CI/CD, Ethical Hacking, Project Management, Node.js, Computer Vision, Agile, ETL",2,BBA,Bangalore,Full-time
+Job_637,Frontend Developer,"Computer Vision, SIEM, Communication, Firewalls, ETL",1,BCA,Hyderabad,Full-time
+Job_638,AI Engineer,"CSS, Flask, GCP, Ethical Hacking",7,MSc,Pune,Full-time
+Job_639,Full Stack Developer,"Ethical Hacking, Java, Hadoop, Python, Agile, Penetration Testing",0,M.Tech,Pune,Contract
+Job_640,Systems Analyst,"Vue.js, Linux, Computer Vision, Spark, Docker",1,M.E,Bangalore,Full-time
+Job_641,Full Stack Developer,"Java, GCP, Express, NoSQL, JavaScript, Deep Learning",5,B.E,Pune,Part-time
+Job_642,Full Stack Developer,"Data Warehousing, Terraform, Linux, Spring Boot",5,MBA,Chennai,Contract
+Job_643,AI Engineer,"Vue.js, Node.js, NLP, Cybersecurity, CSS, MongoDB, Terraform",3,MBA,Pune,Part-time
+Job_644,Machine Learning Engineer,"Project Management, NLP, Java, NoSQL, Spark, Leadership",5,BCA,Chennai,Full-time
+Job_645,Backend Developer,"Ethical Hacking, Project Management, Node.js, Express, Hadoop, SQL",3,BCA,Bangalore,Internship
+Job_646,IT Support Specialist,"Deep Learning, Leadership, PyTorch, Azure",7,PhD,Pune,Full-time
+Job_647,AI Engineer,"CI/CD, Ethical Hacking, Flask, NLP, Leadership",2,B.Tech,Pune,Full-time
+Job_648,Data Scientist,"Project Management, Node.js, Flask, ETL, SIEM",1,BCA,Remote,Full-time
+Job_649,IT Support Specialist,"CI/CD, JavaScript, Spark, Hadoop",1,BCA,Chennai,Contract
+Job_650,IT Support Specialist,"Project Management, Java, Computer Vision, ETL, Spring Boot",5,MSc,Delhi,Part-time
+Job_651,Frontend Developer,"Ethical Hacking, Communication, Cybersecurity, Angular",7,B.Tech,Mumbai,Part-time
+Job_652,Data Scientist,"CI/CD, Vue.js, NoSQL, CSS, PyTorch, Azure",2,PhD,Bangalore,Part-time
+Job_653,Product Manager,"NLP, Linux, NoSQL, Leadership, Kubernetes",7,M.E,Hyderabad,Contract
+Job_654,Machine Learning Engineer,"Vue.js, Java, Docker, CSS",3,BBA,Chennai,Contract
+Job_655,Database Administrator,"Ethical Hacking, Project Management, NLP, AWS, Leadership",0,MBA,Bangalore,Contract
+Job_656,Cybersecurity Analyst,"Ethical Hacking, Project Management, NLP, Azure, Penetration Testing, Scrum",2,BSc,Hyderabad,Full-time
+Job_657,Database Administrator,"Linux, JavaScript, SQL, CSS, Terraform, Agile",3,MCA,Bangalore,Contract
+Job_658,Database Administrator,"MongoDB, AWS, Node.js, Penetration Testing",2,BSc,Delhi,Part-time
+Job_659,Data Scientist,"GCP, Python, MongoDB, Django",0,MBA,Bangalore,Part-time
+Job_660,Cloud Engineer,"Project Management, SQL, ETL, TensorFlow, Machine Learning, Scrum",0,M.Tech,Pune,Internship
+Job_661,Machine Learning Engineer,"Vue.js, Deep Learning, Spark, Hadoop, Docker, PyTorch",1,BCA,Pune,Part-time
+Job_662,Product Manager,"Vue.js, Ethical Hacking, NLP, NoSQL, Django, TensorFlow, Firewalls",1,M.E,Delhi,Full-time
+Job_663,DevOps Engineer,"Deep Learning, NoSQL, Spark, AWS, Python",5,PhD,Mumbai,Part-time
+Job_664,Full Stack Developer,"Vue.js, Express, Communication, Cybersecurity",7,MBA,Mumbai,Part-time
+Job_665,Data Scientist,"Ethical Hacking, Flask, Deep Learning, Linux, Express, Spark, Leadership",2,MCA,Mumbai,Full-time
+Job_666,Systems Analyst,"Flask, Linux, JavaScript, Spark",3,BCA,Pune,Contract
+Job_667,Database Administrator,"NoSQL, AWS, Python, Cybersecurity, CSS, Firewalls",3,PhD,Delhi,Contract
+Job_668,Product Manager,"Vue.js, Node.js, Flask, Leadership, Docker, Cybersecurity",7,MBA,Bangalore,Part-time
+Job_669,Project Manager,"GCP, Penetration Testing, Terraform, Firewalls, React, Scrum",3,MSc,Pune,Contract
+Job_670,Cloud Engineer,"GCP, Computer Vision, CSS, ETL",2,BCA,Chennai,Internship
+Job_671,Backend Developer,"Deep Learning, Express, Leadership, Agile, MongoDB, Terraform, Azure",1,MCA,Pune,Full-time
+Job_672,Frontend Developer,"Vue.js, Deep Learning, NoSQL, Computer Vision, Cybersecurity, CSS",5,PhD,Delhi,Contract
+Job_673,Product Manager,"Node.js, NLP, JavaScript, Spark",0,M.E,Remote,Part-time
+Job_674,Backend Developer,"Vue.js, Linux, Leadership, Python, Django, Penetration Testing, TensorFlow",1,PhD,Remote,Full-time
+Job_675,Cybersecurity Analyst,"Node.js, Java, JavaScript, Leadership, Firewalls",3,B.Tech,Mumbai,Part-time
+Job_676,Project Manager,"NLP, Communication, React, Data Warehousing, Angular",2,MBA,Delhi,Internship
+Job_677,Machine Learning Engineer,"CI/CD, Ethical Hacking, SIEM, Communication, Python, CSS",5,B.Tech,Remote,Full-time
+Job_678,Project Manager,"Java, Linux, MongoDB, Django, Machine Learning",0,PhD,Delhi,Full-time
+Job_679,Product Manager,"Deep Learning, Java, TensorFlow, SIEM, Agile, Angular, HTML",3,PhD,Chennai,Contract
+Job_680,Systems Analyst,"Flask, NLP, Spark, Machine Learning, Angular",1,B.E,Chennai,Part-time
+Job_681,AI Engineer,"NLP, Linux, Leadership, SQL, CSS",3,BCA,Delhi,Full-time
+Job_682,DevOps Engineer,"Ethical Hacking, Deep Learning, GCP, Computer Vision, MongoDB",5,M.Tech,Delhi,Internship
+Job_683,Machine Learning Engineer,"Ethical Hacking, Flask, NLP, Linux",7,M.Tech,Hyderabad,Contract
+Job_684,Web Developer,"Vue.js, Ethical Hacking, Deep Learning, JavaScript, NoSQL, AWS",0,BBA,Delhi,Full-time
+Job_685,Frontend Developer,"HTML, Data Warehousing, AWS, JavaScript",0,M.Tech,Hyderabad,Full-time
+Job_686,Cybersecurity Analyst,"CI/CD, GCP, Leadership, Machine Learning, HTML",7,B.Tech,Bangalore,Internship
+Job_687,Frontend Developer,"Project Management, Python, SQL, Scrum, Kubernetes",2,PhD,Delhi,Full-time
+Job_688,Web Developer,"JavaScript, AWS, Leadership, CSS, Firewalls",3,M.Tech,Remote,Part-time
+Job_689,Systems Analyst,"Deep Learning, JavaScript, AWS, React, Azure",3,BSc,Remote,Part-time
+Job_690,Product Manager,"Ethical Hacking, Project Management, Communication, MongoDB, Penetration Testing, PyTorch",3,PhD,Delhi,Part-time
+Job_691,Backend Developer,"Ethical Hacking, Azure, JavaScript, Cybersecurity",7,B.Tech,Bangalore,Contract
+Job_692,Project Manager,"GCP, Python, Angular, JavaScript",1,M.Tech,Delhi,Contract
+Job_693,Backend Developer,"CI/CD, Node.js, Deep Learning, GCP, Express, Leadership",1,M.Tech,Hyderabad,Contract
+Job_694,Backend Developer,"Vue.js, NLP, JavaScript, Django, Firewalls, Agile",5,MBA,Delhi,Full-time
+Job_695,IT Support Specialist,"Project Management, Computer Vision, Docker, SQL, CSS, React, Scrum",7,M.E,Remote,Internship
+Job_696,IT Support Specialist,"Project Management, Computer Vision, NoSQL, Hadoop, Firewalls, Kubernetes",1,BSc,Hyderabad,Contract
+Job_697,Systems Analyst,"Linux, JavaScript, Agile, CSS, ETL, Kubernetes",2,BBA,Pune,Internship
+Job_698,Data Scientist,"Project Management, Deep Learning, Computer Vision, Leadership, Cybersecurity, Django",7,M.Tech,Mumbai,Contract
+Job_699,Database Administrator,"Vue.js, NLP, NoSQL, Docker",0,B.Tech,Remote,Full-time
+Job_700,Machine Learning Engineer,"CI/CD, Ethical Hacking, Node.js, Java, Linux, Hadoop",2,B.E,Hyderabad,Part-time
+Job_701,Systems Analyst,"Project Management, Node.js, AWS, Communication",1,M.Tech,Pune,Full-time
+Job_702,Frontend Developer,"Java, GCP, Python, Cybersecurity",0,BBA,Pune,Contract
+Job_703,Project Manager,"CI/CD, HTML, SQL, Agile",1,M.Tech,Mumbai,Full-time
+Job_704,Project Manager,"Spark, AWS, SQL, CSS, Django",0,B.E,Remote,Internship
+Job_705,IT Support Specialist,"Project Management, Deep Learning, GCP, Express",3,PhD,Remote,Contract
+Job_706,Machine Learning Engineer,"Vue.js, Linux, Express, JavaScript, Django, Firewalls",2,MBA,Pune,Part-time
+Job_707,Cybersecurity Analyst,"Node.js, Spark, Communication, Cybersecurity",5,B.E,Pune,Contract
+Job_708,Frontend Developer,"Vue.js, Ethical Hacking, Flask, JavaScript, Agile, Penetration Testing, Kubernetes",3,MSc,Pune,Contract
+Job_709,AI Engineer,"Project Management, NLP, NoSQL, Hadoop, SIEM",7,BCA,Pune,Internship
+Job_710,AI Engineer,"NLP, Linux, JavaScript, Python, PyTorch, HTML",1,MBA,Remote,Part-time
+Job_711,Machine Learning Engineer,"Penetration Testing, GCP",7,MCA,Delhi,Part-time
+Job_712,Database Administrator,"Ethical Hacking, Deep Learning, Linux, AWS, Cybersecurity, Angular",1,PhD,Remote,Part-time
+Job_713,Data Scientist,"Node.js, Java, Hadoop, CSS",2,MBA,Pune,Part-time
+Job_714,Machine Learning Engineer,"Express, Cybersecurity, TensorFlow, Firewalls, Spring Boot",1,B.Tech,Mumbai,Full-time
+Job_715,Systems Analyst,"HTML, Node.js, JavaScript, MongoDB, Scrum, Jira",5,MSc,Hyderabad,Full-time
+Job_716,Project Manager,"Vue.js, Deep Learning, JavaScript, Leadership, Machine Learning, Jira",1,BSc,Delhi,Full-time
+Job_717,DevOps Engineer,"Deep Learning, GCP, MongoDB, Kubernetes, Machine Learning, Jira",7,MBA,Delhi,Contract
+Job_718,Full Stack Developer,"Node.js, Deep Learning, Azure, Agile, Spring Boot",5,M.Tech,Mumbai,Part-time
+Job_719,Machine Learning Engineer,"CI/CD, Vue.js, Java, Linux, Deep Learning, Cybersecurity",3,MBA,Bangalore,Part-time
+Job_720,IT Support Specialist,"Deep Learning, JavaScript, Hadoop, MongoDB",0,B.E,Mumbai,Full-time
+Job_721,DevOps Engineer,"Vue.js, Ethical Hacking, NLP, Java, Docker, SQL, CSS",2,B.E,Remote,Internship
+Job_722,Frontend Developer,"Deep Learning, Docker, Penetration Testing, SIEM, Machine Learning, Angular",5,MSc,Hyderabad,Internship
+Job_723,Frontend Developer,"Express, NoSQL, Cybersecurity, Agile, Terraform",7,MSc,Pune,Part-time
+Job_724,DevOps Engineer,"Project Management, Deep Learning, JavaScript, Penetration Testing, TensorFlow",2,MCA,Hyderabad,Part-time
+Job_725,Database Administrator,"Project Management, Flask, Python, SQL, CSS, React",3,B.Tech,Hyderabad,Internship
+Job_726,Full Stack Developer,"GCP, Hadoop, Cybersecurity, CSS, Kubernetes, Data Warehousing",1,B.E,Bangalore,Contract
+Job_727,IT Support Specialist,"Ethical Hacking, Project Management, NLP, Docker, MongoDB",3,MSc,Hyderabad,Internship
+Job_728,Cybersecurity Analyst,"Vue.js, Spring Boot",7,M.E,Remote,Internship
+Job_729,Backend Developer,"NLP, Express, Spark, Communication, Leadership, Cybersecurity",5,M.Tech,Hyderabad,Contract
+Job_730,Database Administrator,"Project Management, GCP, NoSQL, JavaScript, CSS, TensorFlow, PyTorch",5,PhD,Remote,Contract
+Job_731,Full Stack Developer,"Deep Learning, GCP, Computer Vision, Communication",3,BCA,Hyderabad,Part-time
+Job_732,Database Administrator,"Firewalls, Azure, Penetration Testing",1,MBA,Chennai,Part-time
+Job_733,Database Administrator,"Vue.js, Node.js, Linux, NoSQL, Spark",2,B.E,Hyderabad,Contract
+Job_734,Database Administrator,"Computer Vision, Communication, Cybersecurity, Django, TensorFlow",5,MSc,Bangalore,Contract
+Job_735,IT Support Specialist,"CI/CD, Ethical Hacking, Project Management, NLP, SIEM",2,BCA,Remote,Contract
+Job_736,Product Manager,"Node.js, Express, JavaScript, Cybersecurity, CSS, MongoDB",7,B.E,Bangalore,Internship
+Job_737,IT Support Specialist,"Project Management, Spark, AWS, Python, Cybersecurity",1,MSc,Pune,Internship
+Job_738,Full Stack Developer,"Java, GCP, Express, Computer Vision",1,B.E,Bangalore,Contract
+Job_739,Machine Learning Engineer,"Linux, Computer Vision, Communication, Leadership, Spring Boot",0,M.E,Mumbai,Internship
+Job_740,Database Administrator,"Ethical Hacking, Flask, NLP, Deep Learning",0,M.Tech,Remote,Full-time
+Job_741,Backend Developer,"Ethical Hacking, NLP, Python, MongoDB, Django, TensorFlow, Firewalls",2,BSc,Pune,Contract
+Job_742,Web Developer,"Flask, SQL, Penetration Testing, Scrum, Agile, Angular",1,MSc,Bangalore,Contract
+Job_743,Product Manager,"Vue.js, NLP, Java, GCP, Deep Learning",2,M.E,Mumbai,Contract
+Job_744,Cybersecurity Analyst,"JavaScript, Communication, TensorFlow, Agile",2,BCA,Pune,Full-time
+Job_745,Systems Analyst,"Vue.js, Java, Spark, Terraform, SIEM, Kubernetes",2,BBA,Chennai,Part-time
+Job_746,Data Scientist,"Ethical Hacking, GCP, Computer Vision, Data Warehousing, HTML",0,BBA,Remote,Full-time
+Job_747,AI Engineer,"Node.js, Flask, Hadoop, MongoDB, Penetration Testing, Agile",3,MBA,Pune,Internship
+Job_748,Product Manager,"Django, NLP, Terraform, Spring Boot",5,B.E,Bangalore,Contract
+Job_749,Backend Developer,"Ethical Hacking, Flask, NLP, GCP, Linux",2,MSc,Pune,Internship
+Job_750,AI Engineer,"CI/CD, GCP, Django, SIEM",1,PhD,Mumbai,Full-time
+Job_751,Cloud Engineer,"Ethical Hacking, NLP, Java, Python, Cybersecurity",0,MBA,Pune,Internship
+Job_752,Backend Developer,"Ethical Hacking, Java, Hadoop, Communication",1,PhD,Mumbai,Part-time
+Job_753,Frontend Developer,"Docker, Cybersecurity, SQL, CSS, Penetration Testing, React",1,BCA,Delhi,Full-time
+Job_754,Project Manager,"PyTorch, Django, Scrum",3,MBA,Mumbai,Internship
+Job_755,Systems Analyst,"Project Management, Terraform, Azure, Angular",5,MCA,Mumbai,Part-time
+Job_756,AI Engineer,"Spark, Docker, Python, Django, Terraform, Firewalls",7,MBA,Bangalore,Full-time
+Job_757,Systems Analyst,"Vue.js, SIEM, Python, Firewalls",1,MSc,Mumbai,Part-time
+Job_758,Systems Analyst,"CI/CD, NoSQL, Computer Vision, AWS, CSS, SIEM",2,MCA,Chennai,Internship
+Job_759,IT Support Specialist,"CI/CD, NLP, Java, Spark",2,BCA,Delhi,Part-time
+Job_760,Machine Learning Engineer,"Vue.js, Ethical Hacking, Node.js, Flask, Deep Learning",1,BBA,Mumbai,Part-time
+Job_761,Cybersecurity Analyst,"Ethical Hacking, Flask, JavaScript, SIEM, Communication, Django",2,B.E,Pune,Internship
+Job_762,DevOps Engineer,"Computer Vision, Leadership, Python, CSS, ETL",3,BSc,Mumbai,Part-time
+Job_763,Full Stack Developer,"CI/CD, Ethical Hacking, Project Management, Hadoop, Cybersecurity",7,BBA,Bangalore,Full-time
+Job_764,Data Scientist,"Project Management, Node.js, Deep Learning, Hadoop, Django, Firewalls, HTML",5,MBA,Pune,Full-time
+Job_765,Project Manager,"Flask, Deep Learning, Linux, Computer Vision",5,PhD,Pune,Internship
+Job_766,Frontend Developer,"Vue.js, Project Management, Node.js, GCP",3,PhD,Hyderabad,Contract
+Job_767,Frontend Developer,"Vue.js, Flask, Deep Learning, Communication, Python",3,BBA,Chennai,Contract
+Job_768,Full Stack Developer,"Computer Vision, NoSQL, Cybersecurity, SQL, Firewalls",7,B.E,Mumbai,Full-time
+Job_769,Cloud Engineer,"Project Management, Leadership, MongoDB, Django",0,M.E,Chennai,Part-time
+Job_770,Web Developer,"Cybersecurity, SQL, MongoDB, Django",3,M.Tech,Mumbai,Part-time
+Job_771,Web Developer,"Hadoop, MongoDB, Terraform, Scrum, Spring Boot",2,BSc,Hyderabad,Part-time
+Job_772,Systems Analyst,"CI/CD, Project Management, Deep Learning, Agile, Machine Learning",2,B.Tech,Mumbai,Internship
+Job_773,Web Developer,"Node.js, AWS, Leadership, Agile, Django, Machine Learning",3,B.E,Delhi,Internship
+Job_774,Web Developer,"NLP, Docker, MongoDB, Django, Penetration Testing, Terraform, Spring Boot",0,PhD,Hyderabad,Part-time
+Job_775,Frontend Developer,"CI/CD, Ethical Hacking, Project Management, Java",7,BBA,Remote,Full-time
+Job_776,Data Scientist,"NLP, Deep Learning, Linux, AWS, Agile, Data Warehousing",7,BCA,Chennai,Part-time
+Job_777,Systems Analyst,"Vue.js, Project Management, Deep Learning, Computer Vision",2,MCA,Hyderabad,Internship
+Job_778,Backend Developer,"Ethical Hacking, Project Management, Flask, Deep Learning, Spark",7,BCA,Pune,Part-time
+Job_779,Database Administrator,"NoSQL, Deep Learning, Angular, JavaScript",3,B.Tech,Chennai,Part-time
+Job_780,Product Manager,"Ethical Hacking, NLP, Java, Hadoop, Leadership, Penetration Testing, PyTorch",5,BSc,Pune,Full-time
+Job_781,Project Manager,"Vue.js, Ethical Hacking, Deep Learning, Leadership, Python",0,MBA,Bangalore,Internship
+Job_782,Product Manager,"Node.js, NoSQL, Hadoop, Django, Penetration Testing, Terraform",0,B.Tech,Hyderabad,Full-time
+Job_783,Database Administrator,"Project Management, NLP, MongoDB, ETL, Scrum",1,B.Tech,Bangalore,Internship
+Job_784,Cybersecurity Analyst,"Flask, Java, Deep Learning, JavaScript, Computer Vision, Leadership, Scrum",0,PhD,Chennai,Contract
+Job_785,Cloud Engineer,"TensorFlow, Project Management, Angular",2,MCA,Bangalore,Part-time
+Job_786,IT Support Specialist,"Node.js, Linux, Leadership, Django, Terraform, Firewalls, Machine Learning",1,MCA,Hyderabad,Internship
+Job_787,Project Manager,"CI/CD, Computer Vision, AWS, Agile, CSS, Django",1,M.Tech,Chennai,Internship
+Job_788,Cloud Engineer,"Linux, Leadership, Docker, CSS, Penetration Testing",2,PhD,Remote,Internship
+Job_789,AI Engineer,"NLP, Jira, Communication, Docker, SQL",5,BCA,Delhi,Full-time
+Job_790,Cloud Engineer,"Project Management, Azure, Computer Vision, Penetration Testing",2,MSc,Hyderabad,Internship
+Job_791,Project Manager,"Vue.js, Deep Learning, SIEM, MongoDB",0,M.E,Pune,Part-time
+Job_792,Backend Developer,"Node.js, Express, Hadoop, Cybersecurity",3,MCA,Mumbai,Contract
+Job_793,AI Engineer,"Flask, Deep Learning, NLP, JavaScript",0,M.E,Bangalore,Full-time
+Job_794,Full Stack Developer,"Ethical Hacking, GCP, MongoDB, Terraform, TensorFlow, Machine Learning",1,MSc,Bangalore,Part-time
+Job_795,Frontend Developer,"NLP, Express, Spark, Hadoop",3,B.Tech,Chennai,Full-time
+Job_796,Data Scientist,"Spark, Flask, NLP, Jira",5,BSc,Chennai,Internship
+Job_797,Database Administrator,"TensorFlow, Project Management, Express",0,BSc,Delhi,Internship
+Job_798,Product Manager,"Flask, GCP, NoSQL, Spark, Leadership",2,MCA,Mumbai,Internship
+Job_799,Product Manager,"Vue.js, Ethical Hacking, Linux, Computer Vision, Spark, JavaScript, SIEM",3,BBA,Remote,Contract
+Job_800,Cloud Engineer,"Vue.js, MongoDB, Django, Penetration Testing, Angular",7,M.E,Remote,Internship
+Job_801,Systems Analyst,"Ethical Hacking, Computer Vision, JavaScript, AWS, Cybersecurity",7,B.E,Pune,Full-time
+Job_802,Database Administrator,"Flask, Cybersecurity, MongoDB, Terraform, PyTorch",0,MSc,Delhi,Contract
+Job_803,IT Support Specialist,"Ethical Hacking, Project Management, Java, Deep Learning",3,MBA,Chennai,Internship
+Job_804,Frontend Developer,"CI/CD, Express, Hadoop, Leadership, Docker",3,MSc,Bangalore,Internship
+Job_805,Database Administrator,"Project Management, Express, Terraform, React, Scrum",7,B.Tech,Mumbai,Full-time
+Job_806,Cybersecurity Analyst,"Ethical Hacking, NLP, Java, Linux",1,BBA,Bangalore,Full-time
+Job_807,Full Stack Developer,"Project Management, Node.js, Linux, Express",5,MBA,Delhi,Internship
+Job_808,Database Administrator,"Deep Learning, NoSQL, Computer Vision, JavaScript, CSS, Scrum",1,MSc,Delhi,Contract
+Job_809,DevOps Engineer,"Computer Vision, NoSQL, Cybersecurity, SIEM, Kubernetes",2,BCA,Delhi,Contract
+Job_810,Data Scientist,"CI/CD, Node.js, Java, JavaScript, NoSQL, CSS",1,B.Tech,Delhi,Full-time
+Job_811,Product Manager,"Project Management, GCP, Linux, Computer Vision",3,M.Tech,Hyderabad,Part-time
+Job_812,Cloud Engineer,"Vue.js, NLP, Java, Spark, AWS, Leadership, Cybersecurity",1,BSc,Delhi,Part-time
+Job_813,Cybersecurity Analyst,"Flask, Express, Spark, Leadership",1,PhD,Bangalore,Contract
+Job_814,Web Developer,"TensorFlow, Django, Python, Deep Learning",1,M.E,Hyderabad,Full-time
+Job_815,Product Manager,"Ethical Hacking, Flask, NoSQL, Python, Penetration Testing, Data Warehousing",7,MBA,Pune,Full-time
+Job_816,Full Stack Developer,"Project Management, Machine Learning, Computer Vision, HTML",1,MSc,Remote,Part-time
+Job_817,Systems Analyst,"Ethical Hacking, Computer Vision, Python, CSS, Django",0,MBA,Mumbai,Part-time
+Job_818,DevOps Engineer,"Ethical Hacking, Computer Vision, Docker, PyTorch, HTML",7,BBA,Delhi,Full-time
+Job_819,Cloud Engineer,"Spark, Leadership, Cybersecurity, MongoDB, Machine Learning",2,MCA,Bangalore,Contract
+Job_820,Systems Analyst,"GCP, Communication, Cybersecurity, CSS, Penetration Testing, PyTorch",5,PhD,Remote,Contract
+Job_821,Full Stack Developer,"Vue.js, Deep Learning, Spark, Penetration Testing, React",0,M.E,Chennai,Contract
+Job_822,Cybersecurity Analyst,"Vue.js, Flask, Deep Learning, Linux, SIEM, Agile, Firewalls",1,B.Tech,Bangalore,Contract
+Job_823,Cybersecurity Analyst,"Java, Deep Learning, Computer Vision, Leadership, Communication, Python",3,MSc,Bangalore,Contract
+Job_824,Frontend Developer,"Java, Express, NoSQL, Leadership, Communication",3,BCA,Pune,Contract
+Job_825,Full Stack Developer,"Project Management, Vue.js, Communication, Python, Firewalls",5,M.E,Bangalore,Part-time
+Job_826,Machine Learning Engineer,"CI/CD, Vue.js, Flask, Hadoop, Docker",5,MCA,Pune,Part-time
+Job_827,Product Manager,"Node.js, Leadership, Penetration Testing, Scrum, SIEM, Kubernetes",7,MBA,Chennai,Internship
+Job_828,Systems Analyst,"Vue.js, Java, Computer Vision, Docker, Machine Learning",0,BCA,Hyderabad,Part-time
+Job_829,IT Support Specialist,"Vue.js, Flask, GCP, Hadoop, Docker",5,MCA,Delhi,Part-time
+Job_830,IT Support Specialist,"CI/CD, NoSQL, Cybersecurity, CSS, Firewalls",1,MCA,Hyderabad,Contract
+Job_831,Full Stack Developer,"Vue.js, Project Management, GCP, JavaScript, Computer Vision, Cybersecurity",0,PhD,Mumbai,Part-time
+Job_832,Web Developer,"Ethical Hacking, Project Management, Java, Express, Spark, CSS, Jira",1,PhD,Chennai,Contract
+Job_833,DevOps Engineer,"Node.js, Flask, Hadoop, MongoDB, Terraform, React",3,BCA,Bangalore,Internship
+Job_834,Machine Learning Engineer,"Ethical Hacking, Azure, AWS, SIEM, PyTorch",3,MSc,Remote,Part-time
+Job_835,Backend Developer,"Project Management, JavaScript, AWS, SIEM, Cybersecurity, SQL, PyTorch",1,BBA,Hyderabad,Internship
+Job_836,DevOps Engineer,"NLP, Spark, Communication, Leadership, Machine Learning, Data Warehousing",7,BBA,Delhi,Part-time
+Job_837,Database Administrator,"Spark, Firewalls, Angular, NoSQL",5,MCA,Delhi,Internship
+Job_838,Systems Analyst,"Ethical Hacking, JavaScript, Leadership, Cybersecurity, SQL, React",1,MSc,Bangalore,Internship
+Job_839,AI Engineer,"Computer Vision, NoSQL, Hadoop, Cybersecurity, CSS",3,BSc,Mumbai,Full-time
+Job_840,Systems Analyst,"Vue.js, Deep Learning, NoSQL, JavaScript",5,PhD,Bangalore,Internship
+Job_841,Cloud Engineer,"Ethical Hacking, Hadoop, Communication, Penetration Testing, Kubernetes",5,BCA,Delhi,Contract
+Job_842,Data Scientist,"NLP, Java, JavaScript, Cybersecurity, TensorFlow, SIEM, Kubernetes",7,M.Tech,Delhi,Contract
+Job_843,Product Manager,"Flask, Java, NoSQL, Docker",7,MSc,Chennai,Internship
+Job_844,Systems Analyst,"Linux, Spark, AWS, Communication, Python, SQL",1,M.Tech,Pune,Contract
+Job_845,Cloud Engineer,"Vue.js, GCP, Express, HTML",3,B.Tech,Remote,Internship
+Job_846,Machine Learning Engineer,"Vue.js, NLP, Deep Learning, SQL, MongoDB, HTML",5,B.Tech,Delhi,Part-time
+Job_847,DevOps Engineer,"Computer Vision, Spark, MongoDB, Terraform, React",1,M.Tech,Chennai,Internship
+Job_848,Systems Analyst,"GCP, NoSQL, Penetration Testing, ETL, TensorFlow, Machine Learning",1,B.Tech,Remote,Contract
+Job_849,Backend Developer,"Firewalls, Deep Learning, ETL, HTML",2,M.E,Remote,Part-time
+Job_850,Backend Developer,"Ethical Hacking, NLP, Deep Learning, Penetration Testing",2,MBA,Delhi,Contract
+Job_851,Backend Developer,"Vue.js, Project Management, Computer Vision, AWS",2,MCA,Chennai,Internship
+Job_852,Frontend Developer,"Linux, Ethical Hacking, Penetration Testing, GCP",0,M.Tech,Remote,Internship
+Job_853,Cybersecurity Analyst,"Project Management, Computer Vision, Docker, Agile, MongoDB",3,M.E,Pune,Internship
+Job_854,Database Administrator,"Vue.js, Firewalls, Express, HTML",5,B.E,Bangalore,Full-time
+Job_855,Backend Developer,"Express, Computer Vision, Spark, Python, TensorFlow, Scrum",0,BBA,Bangalore,Full-time
+Job_856,Database Administrator,"Vue.js, NLP, Spark, Cybersecurity, SQL, Firewalls",2,M.E,Pune,Full-time
+Job_857,Project Manager,"Vue.js, NLP, Linux, Express, Firewalls, Scrum",7,M.Tech,Remote,Internship
+Job_858,Project Manager,"Node.js, NLP, Linux, NoSQL",0,B.Tech,Delhi,Full-time
+Job_859,Machine Learning Engineer,"Machine Learning, Agile, Flask, NLP",2,M.Tech,Remote,Full-time
+Job_860,AI Engineer,"Deep Learning, Linux, Computer Vision, ETL, Firewalls",1,BSc,Hyderabad,Full-time
+Job_861,Cloud Engineer,"Flask, Computer Vision, SQL, Penetration Testing, PyTorch",2,MBA,Chennai,Part-time
+Job_862,Machine Learning Engineer,"Project Management, Deep Learning, Cybersecurity, Penetration Testing, Agile",1,M.E,Hyderabad,Contract
+Job_863,Systems Analyst,"Node.js, NoSQL, Hadoop, AWS",2,M.E,Chennai,Part-time
+Job_864,Systems Analyst,"Ethical Hacking, Spark, Penetration Testing, Terraform, React",3,M.Tech,Remote,Part-time
+Job_865,DevOps Engineer,"Spark, Hadoop, SIEM, Cybersecurity",3,M.Tech,Chennai,Contract
+Job_866,Data Scientist,"CI/CD, Deep Learning, NoSQL, Computer Vision, Communication, MongoDB, Angular",2,PhD,Delhi,Part-time
+Job_867,Product Manager,"Deep Learning, Penetration Testing, ETL, TensorFlow, Firewalls",3,BSc,Remote,Internship
+Job_868,Cybersecurity Analyst,"CI/CD, Ethical Hacking, Computer Vision, Leadership, Communication, Cybersecurity",0,BSc,Remote,Internship
+Job_869,Backend Developer,"Ethical Hacking, Flask, Express, Leadership, Communication",5,BCA,Hyderabad,Part-time
+Job_870,Database Administrator,"CI/CD, Project Management, Node.js, Deep Learning, GCP, Communication",1,MCA,Chennai,Internship
+Job_871,Product Manager,"Ethical Hacking, Project Management, Java, Deep Learning, Spark, Cybersecurity",1,B.E,Pune,Contract
+Job_872,Machine Learning Engineer,"NLP, Java, JavaScript, SQL, Django, Scrum",5,B.Tech,Pune,Contract
+Job_873,Machine Learning Engineer,"CI/CD, Ethical Hacking, Project Management, Flask, Deep Learning, GCP, Spark",2,PhD,Remote,Contract
+Job_874,Project Manager,"Node.js, NLP, Linux, Django, ETL",1,M.Tech,Chennai,Contract
+Job_875,Systems Analyst,"Ethical Hacking, Express, JavaScript, Docker, Python, MongoDB, Terraform",2,BBA,Mumbai,Contract
+Job_876,Cybersecurity Analyst,"Flask, Spark, Penetration Testing, React, Kubernetes",2,MSc,Pune,Contract
+Job_877,DevOps Engineer,"Linux, MongoDB, SIEM, GCP",7,PhD,Hyderabad,Contract
+Job_878,Machine Learning Engineer,"Vue.js, NLP, Deep Learning, AWS, Kubernetes",7,B.Tech,Delhi,Contract
+Job_879,Web Developer,"Flask, GCP, Hadoop, SQL",7,BCA,Mumbai,Internship
+Job_880,Cybersecurity Analyst,"Express, Docker, SIEM, Azure",7,B.E,Remote,Contract
+Job_881,Machine Learning Engineer,"Project Management, Node.js, Deep Learning, Cybersecurity, Agile, Django",2,PhD,Hyderabad,Contract
+Job_882,Backend Developer,"Docker, Node.js, Linux, ETL",2,M.Tech,Remote,Full-time
+Job_883,Frontend Developer,"Ethical Hacking, Hadoop, TensorFlow, SIEM",3,BSc,Bangalore,Contract
+Job_884,Frontend Developer,"TensorFlow, Ethical Hacking, Leadership, Project Management",1,BCA,Chennai,Internship
+Job_885,IT Support Specialist,"GCP, Express, AWS, Cybersecurity, React, Machine Learning",1,M.Tech,Bangalore,Part-time
+Job_886,Full Stack Developer,"MongoDB, NLP, Java, Computer Vision",1,BCA,Delhi,Full-time
+Job_887,Web Developer,"Java, AWS, Django, SIEM, Azure",5,M.Tech,Bangalore,Full-time
+Job_888,Web Developer,"Ethical Hacking, Node.js, GCP, PyTorch, Kubernetes, Jira",5,M.E,Hyderabad,Full-time
+Job_889,Systems Analyst,"Project Management, GCP, Azure, Leadership",7,B.E,Remote,Internship
+Job_890,Database Administrator,"Linux, MongoDB, Scrum, Data Warehousing, Jira",0,MCA,Mumbai,Part-time
+Job_891,Product Manager,"Ethical Hacking, Computer Vision, Leadership, Python, Cybersecurity, SQL",1,M.Tech,Chennai,Full-time
+Job_892,IT Support Specialist,"Vue.js, GCP, NoSQL, Communication, Firewalls, Agile",0,PhD,Remote,Part-time
+Job_893,DevOps Engineer,"Project Management, Machine Learning, Terraform, React, Scrum, Data Warehousing",7,BBA,Hyderabad,Part-time
+Job_894,Cybersecurity Analyst,"Vue.js, NLP, Java, Cybersecurity",2,MBA,Mumbai,Part-time
+Job_895,Data Scientist,"Ethical Hacking, Deep Learning, Linux, ETL, SIEM",2,PhD,Mumbai,Contract
+Job_896,Cybersecurity Analyst,"Node.js, Azure, NoSQL, Computer Vision",3,PhD,Pune,Internship
+Job_897,DevOps Engineer,"NLP, CSS, MongoDB, Firewalls, Machine Learning, Data Warehousing",3,BBA,Bangalore,Full-time
+Job_898,Full Stack Developer,"Project Management, Linux, Computer Vision, Penetration Testing, ETL, Scrum",1,B.Tech,Hyderabad,Full-time
+Job_899,Cybersecurity Analyst,"Project Management, NoSQL, JavaScript, Agile, SQL, Django, TensorFlow",7,BBA,Bangalore,Internship
+Job_900,Frontend Developer,"Express, Computer Vision, MongoDB, TensorFlow, React, Azure, Spring Boot",5,M.E,Mumbai,Contract
+Job_901,Cybersecurity Analyst,"Vue.js, Project Management, Node.js, GCP, Leadership, MongoDB",3,MSc,Chennai,Contract
+Job_902,Web Developer,"Ethical Hacking, Deep Learning, Java, Linux, Computer Vision, Hadoop",3,PhD,Chennai,Part-time
+Job_903,Data Scientist,"Deep Learning, JavaScript, SIEM, PyTorch, Kubernetes",3,B.Tech,Delhi,Internship
+Job_904,Systems Analyst,"Ethical Hacking, Project Management, NLP, Java, Deep Learning, NoSQL, CSS",1,MBA,Chennai,Contract
+Job_905,AI Engineer,"Ethical Hacking, Node.js, Flask, Linux, AWS, TensorFlow, Machine Learning",2,MCA,Pune,Full-time
+Job_906,Frontend Developer,"Deep Learning, Hadoop, Machine Learning, React, Azure, Angular",5,BCA,Chennai,Part-time
+Job_907,AI Engineer,"Project Management, Spark, SIEM, CSS, ETL, TensorFlow",0,B.E,Remote,Part-time
+Job_908,DevOps Engineer,"Vue.js, Computer Vision, Docker, SQL, Django",1,M.Tech,Bangalore,Full-time
+Job_909,Machine Learning Engineer,"Project Management, Node.js, Communication, CSS",1,BCA,Hyderabad,Contract
+Job_910,Backend Developer,"Django, Flask, ETL",5,B.E,Chennai,Contract
+Job_911,Data Scientist,"Computer Vision, AWS, Leadership, SQL",7,BBA,Hyderabad,Part-time
+Job_912,Frontend Developer,"NLP, JavaScript, Spark, Django, Firewalls, Jira",0,MCA,Remote,Internship
+Job_913,Frontend Developer,"Computer Vision, JavaScript, Penetration Testing, Firewalls, Scrum, PyTorch",1,MBA,Delhi,Internship
+Job_914,Web Developer,"Node.js, NLP, JavaScript, Python, SQL",5,BBA,Chennai,Full-time
+Job_915,Cloud Engineer,"Project Management, NLP, Hadoop, CSS, Penetration Testing",3,BSc,Delhi,Contract
+Job_916,DevOps Engineer,"CI/CD, Deep Learning, Express, Docker",0,BCA,Remote,Contract
+Job_917,Machine Learning Engineer,"TensorFlow, Communication, Agile, NoSQL",5,BCA,Pune,Internship
+Job_918,Machine Learning Engineer,"Vue.js, AWS, Docker, Cybersecurity, Machine Learning",5,MSc,Hyderabad,Contract
+Job_919,Product Manager,"GCP, JavaScript, Hadoop, SIEM, Docker, Cybersecurity, Communication",7,PhD,Remote,Contract
+Job_920,Machine Learning Engineer,"Flask, GCP, Linux, NoSQL, Computer Vision, TensorFlow",2,B.Tech,Bangalore,Full-time
+Job_921,DevOps Engineer,"Node.js, Linux, NoSQL, JavaScript, Computer Vision",1,BSc,Bangalore,Contract
+Job_922,Cloud Engineer,"Communication, AWS, Linux",5,B.E,Chennai,Part-time
+Job_923,Web Developer,"Flask, NLP, Computer Vision, Leadership, Cybersecurity, SQL",5,PhD,Chennai,Full-time
+Job_924,AI Engineer,"Ethical Hacking, Node.js, JavaScript, Penetration Testing, PyTorch, Machine Learning, HTML",0,BBA,Hyderabad,Full-time
+Job_925,Product Manager,"Vue.js, Node.js, JavaScript, Communication, Cybersecurity, SQL",1,M.Tech,Chennai,Full-time
+Job_926,Cybersecurity Analyst,"Ethical Hacking, Express, Leadership, Communication",7,BSc,Mumbai,Contract
+Job_927,Machine Learning Engineer,"Vue.js, Project Management, Communication, SQL",2,BBA,Remote,Contract
+Job_928,Cloud Engineer,"CI/CD, Linux, Python, SQL, Penetration Testing, Firewalls, PyTorch",2,MSc,Mumbai,Contract
+Job_929,Backend Developer,"Flask, GCP, Python, CSS, Penetration Testing, TensorFlow",3,B.E,Hyderabad,Full-time
+Job_930,Systems Analyst,"Hadoop, SIEM, Leadership, Python, SQL, Firewalls",5,M.E,Pune,Full-time
+Job_931,Cybersecurity Analyst,"CI/CD, GCP, Python, MongoDB",0,M.Tech,Remote,Contract
+Job_932,Cybersecurity Analyst,"CI/CD, Ethical Hacking, Deep Learning, Communication",5,MSc,Mumbai,Full-time
+Job_933,Project Manager,"Project Management, Flask, Java, Leadership, Docker, Cybersecurity, Penetration Testing",3,M.E,Delhi,Full-time
+Job_934,Data Scientist,"Ethical Hacking, Azure, JavaScript, SIEM",5,BBA,Bangalore,Internship
+Job_935,Cloud Engineer,"NLP, AWS, Python, Agile, Jira",3,MCA,Bangalore,Part-time
+Job_936,Data Scientist,"Java, NoSQL, Agile, CSS",0,B.Tech,Bangalore,Internship
+Job_937,DevOps Engineer,"Java, Hadoop, Python, Penetration Testing, TensorFlow, PyTorch",7,MBA,Hyderabad,Full-time
+Job_938,Product Manager,"JavaScript, Spark, Python, Cybersecurity",0,M.Tech,Mumbai,Contract
+Job_939,Systems Analyst,"CI/CD, Ethical Hacking, Project Management, Java",7,MSc,Mumbai,Part-time
+Job_940,Project Manager,"Express, AWS, Cybersecurity, SQL",2,M.E,Bangalore,Internship
+Job_941,Cloud Engineer,"CI/CD, Leadership, SIEM, React",0,B.Tech,Delhi,Contract
+Job_942,Frontend Developer,"CI/CD, Node.js, Flask, SIEM, SQL",5,B.Tech,Remote,Internship
+Job_943,Systems Analyst,"CSS, Penetration Testing, Firewalls, JavaScript",2,PhD,Pune,Internship
+Job_944,IT Support Specialist,"CI/CD, Flask, Spark, SQL, CSS, Penetration Testing",2,MCA,Hyderabad,Contract
+Job_945,Project Manager,"Firewalls, Node.js, Penetration Testing, Express",1,B.E,Hyderabad,Internship
+Job_946,Cloud Engineer,"Ethical Hacking, Node.js, Cybersecurity, SQL",1,MCA,Mumbai,Full-time
+Job_947,AI Engineer,"NLP, Spark, ETL, React, Kubernetes",0,BCA,Hyderabad,Part-time
+Job_948,Machine Learning Engineer,"Flask, JavaScript, Terraform, TensorFlow, Agile",1,MSc,Pune,Contract
+Job_949,Data Scientist,"Java, GCP, Linux, Django, Penetration Testing",7,BBA,Remote,Part-time
+Job_950,Project Manager,"Deep Learning, Spark, Hadoop, Communication, Scrum, Angular",0,M.E,Remote,Internship
+Job_951,AI Engineer,"CI/CD, JavaScript, Computer Vision, Hadoop, SQL, PyTorch",5,B.E,Mumbai,Part-time
+Job_952,Web Developer,"NLP, Node.js, Express, Computer Vision, ETL",1,BSc,Chennai,Part-time
+Job_953,Product Manager,"NLP, CSS, TensorFlow, Scrum, Jira",1,M.Tech,Pune,Part-time
+Job_954,Cybersecurity Analyst,"Vue.js, Ethical Hacking, Node.js, JavaScript, AWS",1,BCA,Delhi,Full-time
+Job_955,Data Scientist,"Leadership, Cybersecurity, Django, Firewalls, Scrum",1,B.E,Pune,Part-time
+Job_956,Cloud Engineer,"Node.js, Java, Deep Learning, AWS",7,M.Tech,Pune,Contract
+Job_957,Cloud Engineer,"Project Management, Vue.js, HTML, Azure, Jira",5,M.Tech,Hyderabad,Part-time
+Job_958,Product Manager,"Vue.js, Java, JavaScript, Communication, Docker, Django, Jira",5,B.E,Mumbai,Contract
+Job_959,Database Administrator,"AWS, Flask, Spring Boot",5,M.E,Bangalore,Full-time
+Job_960,Web Developer,"Node.js, Java, Linux, JavaScript",3,MBA,Delhi,Part-time
+Job_961,Database Administrator,"Linux, Docker, SQL, Penetration Testing, SIEM, HTML",5,MCA,Remote,Part-time
+Job_962,Full Stack Developer,"CI/CD, Java, Express, Computer Vision, Spark, Docker, Scrum",3,MSc,Pune,Contract
+Job_963,Web Developer,Penetration Testing,1,BCA,Mumbai,Full-time
+Job_964,IT Support Specialist,"Project Management, Node.js, Deep Learning, Docker, Agile",3,M.E,Delhi,Full-time
+Job_965,Frontend Developer,"GCP, SQL, Django, ETL, Firewalls, SIEM",1,B.E,Bangalore,Part-time
+Job_966,Database Administrator,"Spark, Deep Learning, Angular, HTML",1,PhD,Chennai,Internship
+Job_967,Frontend Developer,"Ethical Hacking, GCP, Communication, MongoDB, Agile",1,M.Tech,Bangalore,Internship
+Job_968,Full Stack Developer,"CI/CD, Node.js, Deep Learning, GCP, Cybersecurity, SIEM, Machine Learning",5,MSc,Chennai,Internship
+Job_969,DevOps Engineer,"Project Management, NLP, Deep Learning, GCP",1,BSc,Delhi,Contract
+Job_970,Machine Learning Engineer,"JavaScript, Agile, SQL, React, Machine Learning",5,PhD,Delhi,Full-time
+Job_971,IT Support Specialist,"Flask, Deep Learning, Computer Vision, Cybersecurity",2,BSc,Hyderabad,Contract
+Job_972,Backend Developer,"SQL, Project Management, Java, Python",7,B.Tech,Mumbai,Internship
+Job_973,Web Developer,"CI/CD, Node.js, Deep Learning, Computer Vision",1,M.E,Bangalore,Internship
+Job_974,Data Scientist,"Node.js, Deep Learning, Express, AWS, Scrum, Azure",0,PhD,Mumbai,Part-time
+Job_975,Database Administrator,"Node.js, Azure, Express, NoSQL, Communication",3,M.E,Mumbai,Full-time
+Job_976,Project Manager,"Node.js, Java, GCP, Deep Learning",0,B.Tech,Bangalore,Part-time
+Job_977,Frontend Developer,"Java, Spark, Communication, MongoDB, Django",1,B.Tech,Delhi,Internship
+Job_978,DevOps Engineer,"CI/CD, Deep Learning, Django, ETL, TensorFlow, Azure, Scrum",5,BBA,Chennai,Part-time
+Job_979,AI Engineer,"Project Management, Node.js, Flask, GCP, Hadoop, SIEM, Azure",2,B.E,Remote,Contract
+Job_980,Cybersecurity Analyst,"NoSQL, JavaScript, SIEM, ETL, PyTorch, React",7,MCA,Remote,Full-time
+Job_981,Product Manager,"Project Management, Flask, Deep Learning, Express, AWS, Agile",2,M.E,Chennai,Full-time
+Job_982,Frontend Developer,"Machine Learning, Penetration Testing, Terraform, Firewalls, Kubernetes",0,PhD,Remote,Contract
+Job_983,DevOps Engineer,"Hadoop, Agile, HTML",5,MBA,Delhi,Internship
+Job_984,Product Manager,"Deep Learning, Python, Cybersecurity, MongoDB",1,MCA,Remote,Contract
+Job_985,Database Administrator,"Project Management, Node.js, Communication, MongoDB",1,BSc,Delhi,Contract
+Job_986,DevOps Engineer,"Ethical Hacking, Flask, Docker, Agile, SIEM, Azure",1,BCA,Bangalore,Contract
+Job_987,Cybersecurity Analyst,"Linux, GCP, Cybersecurity, SQL",7,B.E,Delhi,Part-time
+Job_988,Product Manager,"HTML, Flask, Express, JavaScript",7,MBA,Mumbai,Full-time
+Job_989,Full Stack Developer,"Spring Boot, MongoDB, Cybersecurity, Express",0,M.Tech,Bangalore,Part-time
+Job_990,Machine Learning Engineer,"Deep Learning, Express, Django, SIEM, Agile, Data Warehousing",0,BSc,Pune,Internship
+Job_991,Cloud Engineer,"MongoDB, Firewalls",7,PhD,Pune,Contract
+Job_992,Full Stack Developer,"CI/CD, Deep Learning, Communication, SQL, Django",7,MCA,Hyderabad,Contract
+Job_993,Product Manager,"CI/CD, Project Management, Flask, JavaScript, Leadership, MongoDB, Django",5,MCA,Delhi,Full-time
+Job_994,Project Manager,"Vue.js, Ethical Hacking, Deep Learning, Express",0,PhD,Chennai,Full-time
+Job_995,Web Developer,"CI/CD, Ethical Hacking, Spark, Hadoop, Leadership",0,MSc,Remote,Internship
+Job_996,Backend Developer,"Deep Learning, Express, Docker, Cybersecurity",0,M.E,Pune,Full-time
+Job_997,DevOps Engineer,"Node.js, Deep Learning, Communication, Cybersecurity",3,B.E,Pune,Full-time
+Job_998,Cloud Engineer,"NLP, NoSQL, Cybersecurity, Django",3,BBA,Bangalore,Contract
+Job_999,Web Developer,"CI/CD, Project Management, Deep Learning, Computer Vision, MongoDB",7,M.Tech,Remote,Part-time
+Job_1000,Web Developer,"Deep Learning, AWS, Cybersecurity, Agile, MongoDB, Machine Learning",2,MBA,Delhi,Internship
