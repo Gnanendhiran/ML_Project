@@ -1,0 +1,54 @@
+Job Title: AI Engineer
+
+Job ID: JD_AI_001
+
+Location: Bangalore / Pune / Remote
+
+Employment Type: Full-time
+
+Job Level: Mid-Level
+
+Description:
+We are seeking an innovative and highly skilled AI Engineer to design and implement intelligent systems that solve real-world business problems. The candidate should be proficient in developing and deploying deep learning, NLP, and computer vision models using cutting-edge AI frameworks. You will collaborate with data scientists, ML engineers, and software developers to integrate AI-driven solutions into scalable products.
+
+Responsibilities:
+
+Design, develop, and deploy AI/ML models for automation, prediction, and recommendation systems.
+
+Work with Python, TensorFlow, PyTorch, and Scikit-learn to build and optimize AI models.
+
+Preprocess and analyze large datasets using Pandas, NumPy, and SQL.
+
+Integrate AI pipelines with cloud platforms (AWS, Azure, or GCP).
+
+Develop REST APIs to deploy and serve models in production.
+
+Collaborate with data engineers to ensure data quality and scalability.
+
+Research and apply the latest advancements in LLMs, NLP, and deep learning.
+
+Required Skills:
+
+Strong programming experience in Python
+
+Expertise in Machine Learning, Deep Learning, and Neural Networks
+
+Hands-on with TensorFlow, PyTorch, and Scikit-learn
+
+Experience in NLP, Computer Vision, or Generative AI
+
+Familiarity with SQL, Git, and Linux
+
+Knowledge of data preprocessing and model evaluation techniques
+
+Preferred Education:
+B.Tech / B.E / M.Tech / M.Sc in Computer Science, Artificial Intelligence, or related field
+
+Preferred Experience:
+2–5 years of experience in AI/ML development
+Experience with real-world AI projects or applied research
+
+Nice-to-Have Skills (Complementary):
+Knowledge of MLOps, Docker, and Kubernetes
+Experience with LLMs (GPT, BERT) and LangChain
+Cloud AI certifications (AWS Machine Learning, Google Cloud AI Engineer)

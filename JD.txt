@@ -1,0 +1,61 @@
+🧠 Job Title: AI Engineer
+
+Job ID: JD_AI_001
+
+Location: Bangalore / Pune / Remote
+
+Employment Type: Full-time
+
+Job Level: Mid-Level
+
+Description:
+
+We are looking for a passionate AI Engineer to design and implement machine learning models and intelligent systems that solve real-world business problems. You will work closely with data scientists, software engineers, and product teams to build scalable AI solutions using deep learning, NLP, and computer vision techniques.
+
+Responsibilities:
+
+Design, develop, and deploy AI/ML models for prediction, recommendation, and automation.
+
+Work with Python, TensorFlow, PyTorch, and Scikit-learn to build and optimize models.
+
+Preprocess and analyze large datasets using Pandas, NumPy, and SQL.
+
+Integrate machine learning pipelines with cloud platforms (AWS, Azure, or GCP).
+
+Develop REST APIs to serve AI models in production.
+
+Collaborate with data engineers to ensure data quality and availability.
+
+Stay updated with the latest research in AI, ML, and deep learning.
+
+Required Skills:
+
+Strong experience in Python programming
+
+Knowledge of Machine Learning, Deep Learning, and Neural Networks
+
+Familiar with TensorFlow, PyTorch, Keras, OpenCV, and NLTK
+
+Experience in NLP, Computer Vision, or Recommendation Systems
+
+Understanding of data preprocessing, feature engineering, and model evaluation
+
+Experience with SQL, Git, and Linux environments
+
+Preferred Education:
+
+B.Tech / B.E / M.Tech / M.Sc in Computer Science, Artificial Intelligence, or related field
+
+Preferred Experience:
+
+0 years of experience Fresher in AI/ML development
+
+Hands-on with real-world AI projects or research publications
+
+Nice-to-Have Skills (Complementary):
+
+Knowledge of MLOps and Docker/Kubernetes
+
+Exposure to LangChain, LLMs (like GPT, BERT), and Prompt Engineering
+
+Cloud certifications (AWS Machine Learning, Google Cloud AI Engineer)
